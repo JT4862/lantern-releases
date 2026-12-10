@@ -1,0 +1,12 @@
+{
+ "beta": {
+  "version": "26.3",
+  "channel": "beta",
+  "commit": "ad0e58c",
+  "sha256": "747445f38aeb22397f2a43eeceab185903d563f284af098fc62c1eb6f20b18c8",
+  "size": 19357366,
+  "file": "lantern-26.3.tar.gz",
+  "date": "2026-12-10T14:35:31.748Z",
+  "url": "https://github.com/JT4862/lantern-releases/releases/download/v26.3/lantern-26.3.tar.gz"
+ }
+}
