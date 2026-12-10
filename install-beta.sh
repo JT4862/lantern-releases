@@ -135,7 +135,7 @@ channels="$(curl -fsSL "$RELEASES/channels.json")" || die "can't reach Lantern's
 pick() { echo "$channels" | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{const e=JSON.parse(s)[process.argv[1]];if(e)console.log([e.version,e.url,e.sha256].join(" "))})' "$1"; }
 offer="$(pick "$CHANNEL")"
 if [ -z "$offer" ] && [ "$CHANNEL" = stable ]; then
-  echo "there's no release on the stable channel yet: using beta (you can switch in Pi settings > Updates)"
+  echo "there's no release on the stable channel yet: using beta (you can switch in Settings > Updates)"
   CHANNEL=beta; offer="$(pick beta)"
 fi
 [ -n "$offer" ] || die "nothing published on the $CHANNEL channel"
@@ -268,7 +268,7 @@ python3 "$HOME/radio-node/lantern_update.py" >/dev/null 2>&1 || true
 say "Done: Lantern $(node -p 'require(process.argv[1]).version' "$HOME/lantern/lantern-version.json") on the $CHANNEL channel"
 echo "Open it from a phone, tablet or computer on this network:"
 echo "    http://lantern.local      (or http://$(hostname).local)"
-echo "It checks for updates every 6 hours and installs them itself (Pi settings > Updates)."
+echo "It checks for updates every 6 hours and installs them itself (Settings > Updates)."
 [ "$REGROUP" = 1 ] && echo "Reboot once so the radio programs get access to serial ports and sound cards."
 [ -f "$CONF_RN/config.json" ] || echo "To add a radio later: plug it in and run this installer again."
 exit 0
