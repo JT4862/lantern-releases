@@ -86,7 +86,8 @@ case "$TRANSCRIPTION" in yes|y) TRANSCRIPTION=yes ;; *) TRANSCRIPTION=no ;; esac
 # ------------------------------------------------------------------ system packages
 say "System packages"
 if command -v apt-get >/dev/null; then
-  pkgs=(curl ca-certificates xz-utils python3 python3-venv alsa-utils avahi-daemon python3-dbus)
+  # libhamlib-utils: rigctl/rigctld, for radios Lantern has no driver of its own for (Settings > Radio).
+  pkgs=(curl ca-certificates xz-utils python3 python3-venv alsa-utils avahi-daemon python3-dbus libhamlib-utils)
   missing=()
   for p in "${pkgs[@]}"; do dpkg -s "$p" >/dev/null 2>&1 || missing+=("$p"); done
   if [ ${#missing[@]} -gt 0 ]; then
@@ -222,10 +223,11 @@ PY
       fi
     fi
   else
-    echo "(no serial devices found: plug a radio in and run this again to add it)"
+    echo "(no serial devices found: plug a radio in any time, then Settings > Radio in Lantern)"
   fi
 fi
-[ -f "$CONF_RN/config.json" ] && UNITS+=(radio-node audio-node)
+# Always: with no radio set up they wait, and Settings > Radio connects one any time (2026-12-10).
+UNITS+=(radio-node audio-node)
 
 # ------------------------------------------------------------------ transcription (optional)
 if [ "$TRANSCRIPTION" = yes ]; then

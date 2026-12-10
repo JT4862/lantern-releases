@@ -218,7 +218,7 @@ PY
       echo "radio: $model on ${ports[$((n - 1))]#/dev/}, audio from $audio"
     fi
   else
-    echo "(no radio serial ports found: plug a radio in and run this again to add it)"
+    echo "(no radio serial ports found: plug a radio in any time, then Settings > Radio in Lantern)"
   fi
 fi
 
@@ -254,7 +254,7 @@ agent() {
 <key>Label</key><string>$label</string>
 <key>ProgramArguments</key><array>$args</array>
 <key>WorkingDirectory</key><string>$dir</string>
-<key>EnvironmentVariables</key><dict><key>PATH</key><string>$HOME/.local/node/bin:$VENV/bin:/usr/bin:/bin:/usr/sbin:/sbin</string><key>HOME</key><string>$HOME</string></dict>
+<key>EnvironmentVariables</key><dict><key>PATH</key><string>$HOME/.local/node/bin:$VENV/bin:/usr/bin:/bin:/usr/sbin:/sbin:/opt/homebrew/bin:/usr/local/bin</string><key>HOME</key><string>$HOME</string></dict>
 <key>StandardOutPath</key><string>$LOGS/$name.log</string>
 <key>StandardErrorPath</key><string>$LOGS/$name.log</string>
 $when
@@ -265,10 +265,9 @@ PLIST
   launchctl bootstrap "$DOMAIN" "$plist" || echo "  ($name did not load: see $LOGS/$name.log)"
 }
 agent lantern-server keepalive "$HOME/lantern" "$NODE" server.js
-if [ -f "$CONF_RN/config.json" ]; then
-  agent radio-node keepalive "$HOME/radio-node" "$VENV/bin/python" "$HOME/radio-node/radio_node.py"
-  agent audio-node keepalive "$HOME/radio-node" "$VENV/bin/python" "$HOME/radio-node/audio_node.py"
-fi
+# Always: with no radio set up they wait, and Settings > Radio connects one any time (2026-12-10).
+agent radio-node keepalive "$HOME/radio-node" "$VENV/bin/python" "$HOME/radio-node/radio_node.py"
+agent audio-node keepalive "$HOME/radio-node" "$VENV/bin/python" "$HOME/radio-node/audio_node.py"
 if [ "$TRANSCRIPTION" = yes ]; then
   agent whisper-node keepalive "$HOME/radio-node" "$VENV/bin/python" "$HOME/radio-node/whisper_node.py"
 fi
