@@ -10,6 +10,17 @@
    "needs": null,
    "notes": "the neural CW decoder Lantern has shipped since 2026-12-08 (v1's package was refused: a macOS ._ file)",
    "date": "2026-12-10T14:56:23.590Z"
+  },
+  "whisper-net-base": {
+   "name": "whisper-net-base",
+   "version": 1,
+   "file": "lantern-model-whisper-net-base-1.tar.gz",
+   "sha256": "6833be85c1790793f7145fb4f1c85beaf33fa3f02c9e858af5b2c7c9783b7365",
+   "size": 59028236,
+   "url": "https://github.com/JT4862/lantern-releases/releases/download/model-whisper-net-base-v1/lantern-model-whisper-net-base-1.tar.gz",
+   "needs": "whisper-node",
+   "notes": "Whisper base.en fine-tuned on Lantern's net recordings (station/stt-lab): 59% of call signs vs 39% stock",
+   "date": "2026-12-10T15:06:06.293Z"
   }
  }
 }
