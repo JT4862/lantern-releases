@@ -290,6 +290,6 @@ echo "Open it on this Mac:  http://localhost:$PORT/station/"
 echo "From a phone or tablet on this network:  http://$(scutil --get LocalHostName 2>/dev/null || hostname -s).local:$PORT/station/"
 echo "It checks for updates every 6 hours and installs them itself (Settings > Updates)."
 echo "Keep the Mac awake while it's your station: System Settings > Energy (or Battery > Options)."
-[ -f "$CONF_RN/config.json" ] || echo "To add a radio later: plug it in and run this installer again."
+[ -f "$CONF_RN/config.json" ] || echo "To add a radio later: plug it in, then Settings > Connect a radio in Lantern."
 if [ "$YES" = 0 ] && [ -r /dev/tty ]; then open "http://localhost:$PORT/station/" || true; fi
 exit 0
