@@ -21,6 +21,17 @@
    "needs": "whisper-node",
    "notes": "Whisper base.en fine-tuned on Lantern's net recordings (station/stt-lab): 59% of call signs vs 39% stock",
    "date": "2026-12-10T15:06:06.293Z"
+  },
+  "fcc-callbook": {
+   "name": "fcc-callbook",
+   "version": 1,
+   "file": "lantern-model-fcc-callbook-1.tar.gz",
+   "sha256": "a86ebf59c29443fcbe351e6a447f74fa33ee611ac5a4ac4b8ce5ec7f2ed646da",
+   "size": 23006903,
+   "url": "https://github.com/JT4862/lantern-releases/releases/download/model-fcc-callbook-v1/lantern-model-fcc-callbook-1.tar.gz",
+   "needs": null,
+   "notes": "US call sign book from the FCC license file of Sun Dec  6 09:07:38 EST 2026",
+   "date": "2026-12-10T18:21:36.304Z"
   }
  }
 }
