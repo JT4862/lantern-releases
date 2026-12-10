@@ -1,0 +1,15 @@
+{
+ "beta": {
+  "cwnet": {
+   "name": "cwnet",
+   "version": 1,
+   "file": "lantern-model-cwnet-1.tar.gz",
+   "sha256": "1924a7a3801f4e6e13b99b6c5a6a025427dc9a0e0fa5059f439c1911903bd2a6",
+   "size": 4569478,
+   "url": "https://github.com/JT4862/lantern-releases/releases/download/model-cwnet-v1/lantern-model-cwnet-1.tar.gz",
+   "needs": null,
+   "notes": "the neural CW decoder Lantern has shipped since 2026-12-08",
+   "date": "2026-12-10T14:54:39.343Z"
+  }
+ }
+}
