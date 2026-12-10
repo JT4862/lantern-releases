@@ -249,7 +249,8 @@ for t in "${TIMERS[@]}"; do cp "$HOME/lantern/radio-node/$t.service" "$HOME/lant
 # Port 80 for http://lantern.local with no port to type (one sysctl line), and Lantern running with
 # nobody logged in (linger). Both once, with sudo.
 [ "$(cat /proc/sys/net/ipv4/ip_unprivileged_port_start 2>/dev/null || echo 1024)" -le 80 ] || sudo bash "$HOME/radio-node/lantern-port80.sh" >/dev/null
-sudo loginctl enable-linger "$(id -un)"
+# (Already on, as on the Pi image's first boot: no sudo, so no password.)
+[ "$(loginctl show-user "$(id -un)" -p Linger --value 2>/dev/null)" = yes ] || sudo loginctl enable-linger "$(id -un)"
 for i in $(seq 1 20); do [ -S "$XDG_RUNTIME_DIR/bus" ] && break; sleep 0.5; done
 systemctl --user daemon-reload
 for u in "${UNITS[@]}"; do systemctl --user enable --now "$u.service" >/dev/null 2>&1 || echo "  ($u did not start: systemctl --user status $u)"; done
@@ -272,5 +273,5 @@ echo "Open it from a phone, tablet or computer on this network:"
 echo "    http://lantern.local      (or http://$(hostname).local)"
 echo "It checks for updates every 6 hours and installs them itself (Settings > Updates)."
 [ "$REGROUP" = 1 ] && echo "Reboot once so the radio programs get access to serial ports and sound cards."
-[ -f "$CONF_RN/config.json" ] || echo "To add a radio later: plug it in and run this installer again."
+[ -f "$CONF_RN/config.json" ] || echo "To add a radio later: plug it in, then Settings > Connect a radio in Lantern."
 exit 0
