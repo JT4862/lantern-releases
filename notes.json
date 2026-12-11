@@ -1,5 +1,21 @@
 {
  "versions": {
+  "26.34": {
+   "channel": "beta",
+   "date": "2026-12-11T02:15:33.665Z",
+   "commit": "bb5bb04",
+   "items": [
+    {
+     "title": "Editing a repeater: a pop-up, with its tone mode; saving keeps its note",
+     "points": [
+      "EDIT on a repeater opens a pop-up with its settings",
+      "Each repeater has a Tone mode: TONE (send the tone) or TSQL (send it and stay quiet until the repeater sends it back, so the squelch can stay low)",
+      "Saving a repeater keeps its note"
+     ],
+     "pr": 198
+    }
+   ]
+  },
   "26.33": {
    "channel": "beta",
    "date": "2026-12-11T01:58:48.363Z",
