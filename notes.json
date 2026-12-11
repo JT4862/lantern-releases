@@ -1,5 +1,21 @@
 {
  "versions": {
+  "26.41": {
+   "channel": "beta",
+   "date": "2026-12-11T16:32:51.590Z",
+   "commit": "5d4b4b3",
+   "items": [
+    {
+     "title": "The radio window on a phone: readable waterfall labels, the audio toolbar, the meters",
+     "points": [
+      "On a phone, the SDR waterfall's frequency labels no longer pile on top of each other",
+      "On a phone, the audio toolbar (response, gain, AGC, EQ) no longer overlaps itself, and the meters use the full width",
+      "The waterfall's Noise setting starts on DIM"
+     ],
+     "pr": 207
+    }
+   ]
+  },
   "26.34": {
    "channel": "beta",
    "date": "2026-12-11T02:15:33.665Z",
