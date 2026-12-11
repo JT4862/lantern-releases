@@ -1,0 +1,312 @@
+{
+ "versions": {
+  "26.27": {
+   "channel": "beta",
+   "date": "2026-12-11T00:41:41.368Z",
+   "commit": "bb1ee9e",
+   "items": [
+    {
+     "title": "HF pages follow the connected radio; new menu, Settings tabs, release notes",
+     "points": [
+      "Connecting a radio switches HF, CW and FT8 to it right away, with no reload",
+      "Settings shows the connected radio in a green box with its frequency, and offers its USB sound card with one button",
+      "The radio's own sound card is found on a Mac too",
+      "New menu: Home, UHF/VHF, HF, CW, FT8, Logbook, History, Settings",
+      "Emergency is a button next to the clock",
+      "Settings has tabs: Station, Radios, Repeaters, Updates, Network (Repeaters moved here)",
+      "Click the build box at the top right to see what's in each build; Updates shows what's new before you install"
+     ],
+     "pr": 191
+    }
+   ]
+  },
+  "26.26": {
+   "channel": "beta",
+   "date": "2026-12-10T22:44:02Z",
+   "commit": "33e299d",
+   "items": [
+    {
+     "title": "Updates on a Mac: the new server really starts (launchd race)",
+     "points": [],
+     "pr": 190
+    }
+   ]
+  },
+  "26.25": {
+   "channel": "beta",
+   "date": "2026-12-10T22:34:16Z",
+   "commit": "27ebf15",
+   "items": [
+    {
+     "title": "Updating Lantern shows itself; Lantern's own confirm boxes",
+     "points": [],
+     "pr": 189
+    }
+   ]
+  },
+  "26.24": {
+   "channel": "beta",
+   "date": "2026-12-10T21:59:12Z",
+   "commit": "587a8fb",
+   "items": [
+    {
+     "title": "Connect a radio: plug in the cable, the radio is found or picked from one list",
+     "points": [],
+     "pr": 188
+    }
+   ]
+  },
+  "26.23": {
+   "channel": "beta",
+   "date": "2026-12-10T21:54:56Z",
+   "commit": "bc83ba1",
+   "items": [
+    {
+     "title": "Changing the license later: upgrades and newly licensed listeners",
+     "points": [],
+     "pr": 187
+    }
+   ]
+  },
+  "26.22": {
+   "channel": "beta",
+   "date": "2026-12-10T21:53:56Z",
+   "commit": "f4ea703",
+   "items": [
+    {
+     "title": "Setup: callsign fills in the rest, town gives the grid, listening-only license",
+     "points": [],
+     "pr": 186
+    }
+   ]
+  },
+  "26.21": {
+   "channel": "beta",
+   "date": "2026-12-10T21:45:32Z",
+   "commit": "d29a172",
+   "items": [
+    {
+     "title": "Lantern for Mac as an app: its own window, setup with a progress bar",
+     "points": [],
+     "pr": 185
+    }
+   ]
+  },
+  "26.20": {
+   "channel": "beta",
+   "date": "2026-12-10T18:21:38Z",
+   "commit": "6f0d00a",
+   "items": [
+    {
+     "title": "A Mac uninstaller (into the Trash)",
+     "points": [],
+     "pr": 184
+    }
+   ]
+  },
+  "26.19": {
+   "channel": "beta",
+   "date": "2026-12-10T18:13:40Z",
+   "commit": "21462ef",
+   "items": [
+    {
+     "title": "Offline US call sign lookups: the FCC license file as a weekly pack",
+     "points": [],
+     "pr": 183
+    }
+   ]
+  },
+  "26.18": {
+   "channel": "beta",
+   "date": "2026-12-10T17:57:08Z",
+   "commit": "73b329c",
+   "items": [
+    {
+     "title": "A Raspberry Pi image: flash, boot, open lantern.local",
+     "points": [],
+     "pr": 182
+    }
+   ]
+  },
+  "26.17": {
+   "channel": "beta",
+   "date": "2026-12-10T17:29:21Z",
+   "commit": "b8965dd",
+   "items": [
+    {
+     "title": "Lantern shows how a phone opens it (the Mac's own name)",
+     "points": [],
+     "pr": 181
+    }
+   ]
+  },
+  "26.16": {
+   "channel": "beta",
+   "date": "2026-12-10T17:25:30Z",
+   "commit": "075e7eb",
+   "items": [
+    {
+     "title": "The beta agreement, and Lantern's logs to lanternradio.cloud",
+     "points": [],
+     "pr": 180
+    }
+   ]
+  },
+  "26.15": {
+   "channel": "beta",
+   "date": "2026-12-10T17:00:16Z",
+   "commit": "984f3f0",
+   "items": [
+    {
+     "title": "Connect a radio from Settings; Hamlib for radios Lantern has no driver for",
+     "points": [],
+     "pr": 179
+    }
+   ]
+  },
+  "26.14": {
+   "channel": "beta",
+   "date": "2026-12-10T16:49:33Z",
+   "commit": "a03c471",
+   "items": [
+    {
+     "title": "A double-click installer for the Mac",
+     "points": [],
+     "pr": 178
+    }
+   ]
+  },
+  "26.13": {
+   "channel": "beta",
+   "date": "2026-12-10T16:42:06Z",
+   "commit": "f6d8ed4",
+   "items": [
+    {
+     "title": "Setup starts from the installer's answers",
+     "points": [],
+     "pr": 177
+    }
+   ]
+  },
+  "26.12": {
+   "channel": "beta",
+   "date": "2026-12-10T16:35:05Z",
+   "commit": "ff8e8a4",
+   "items": [
+    {
+     "title": "Lantern on a Mac: Settings, not Pi settings; remote access through the Tailscale app",
+     "points": [],
+     "pr": 176
+    }
+   ]
+  },
+  "26.11": {
+   "channel": "beta",
+   "date": "2026-12-10T16:14:55Z",
+   "commit": "aafd38c",
+   "items": [
+    {
+     "title": "Editors for radios and channels; one list of repeaters and nets everywhere",
+     "points": [],
+     "pr": 175
+    }
+   ]
+  },
+  "26.10": {
+   "channel": "beta",
+   "date": "2026-12-10T15:51:34Z",
+   "commit": "7e5e716",
+   "items": [
+    {
+     "title": "Each station's own settings: a setup screen, not KE9CLP's compiled in",
+     "points": [],
+     "pr": 174
+    }
+   ]
+  },
+  "26.9": {
+   "channel": "beta",
+   "date": "2026-12-10T15:40:08Z",
+   "commit": "67d0c17",
+   "items": [
+    {
+     "title": "A bug and feedback button on every page",
+     "points": [],
+     "pr": 173
+    }
+   ]
+  },
+  "26.8": {
+   "channel": "beta",
+   "date": "2026-12-10T15:23:24Z",
+   "commit": "c45cffc",
+   "items": [
+    {
+     "title": "Lantern for Mac: installer, plus the radio programs and updater on macOS",
+     "points": [],
+     "pr": 172
+    }
+   ]
+  },
+  "26.7": {
+   "channel": "beta",
+   "date": "2026-12-10T15:08:09Z",
+   "commit": "cfbddec",
+   "items": [
+    {
+     "title": "Lantern for Linux: one installer for your own Pi or any Debian-family computer",
+     "points": [],
+     "pr": 171
+    }
+   ]
+  },
+  "26.6": {
+   "channel": "beta",
+   "date": "2026-12-10T15:06:06Z",
+   "commit": "9271fec",
+   "items": [
+    {
+     "title": "Model packer drops macOS ._ files inside the model folder too",
+     "points": [],
+     "pr": 170
+    }
+   ]
+  },
+  "26.5": {
+   "channel": "beta",
+   "date": "2026-12-10T14:56:23Z",
+   "commit": "01db198",
+   "items": [
+    {
+     "title": "Packs: no macOS ._ files (a box rightly refused cwnet v1 for one)",
+     "points": [],
+     "pr": 169
+    }
+   ]
+  },
+  "26.4": {
+   "channel": "beta",
+   "date": "2026-12-10T14:54:39Z",
+   "commit": "31a07d7",
+   "items": [
+    {
+     "title": "Trained models as their own versioned downloads, on the same channels",
+     "points": [],
+     "pr": 168
+    }
+   ]
+  },
+  "26.3": {
+   "channel": "beta",
+   "date": "2026-12-10T14:26:10Z",
+   "commit": "ad0e58c",
+   "items": [
+    {
+     "title": "Updates on two channels (release and beta), versions 26, 26.1 …",
+     "points": [],
+     "pr": 167
+    }
+   ]
+  }
+ }
+}
