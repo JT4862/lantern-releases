@@ -1,5 +1,20 @@
 {
  "versions": {
+  "26.33": {
+   "channel": "beta",
+   "date": "2026-12-11T01:58:48.363Z",
+   "commit": "4998a37",
+   "items": [
+    {
+     "title": "SDR waterfall: hide the background noise; the radio's mark at the top",
+     "points": [
+      "The SDR waterfall has a Noise setting: SHOW, DIM or HIDE. HIDE draws the background noise black, so a repeater keying up stands out",
+      "Where your radio is tuned shows as a thick mark at the top of the waterfall instead of a line down through it"
+     ],
+     "pr": 197
+    }
+   ]
+  },
   "26.32": {
    "channel": "beta",
    "date": "2026-12-11T01:44:31.014Z",

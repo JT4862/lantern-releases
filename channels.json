@@ -1,12 +1,12 @@
 {
  "beta": {
-  "version": "26.32",
+  "version": "26.33",
   "channel": "beta",
-  "commit": "6bade32",
-  "sha256": "ed561e93fc02080b10695419ae3991e65467b07aac50d528edbca338d2a3b2c7",
-  "size": 19450720,
-  "file": "lantern-26.32.tar.gz",
-  "date": "2026-12-11T01:44:18.988Z",
-  "url": "https://github.com/JT4862/lantern-releases/releases/download/v26.32/lantern-26.32.tar.gz"
+  "commit": "4998a37",
+  "sha256": "f21fce9d2996c9723d354c3a26d5cb3ee1b9c2e634d462fde63c2736373e677f",
+  "size": 19447568,
+  "file": "lantern-26.33.tar.gz",
+  "date": "2026-12-11T01:58:35.769Z",
+  "url": "https://github.com/JT4862/lantern-releases/releases/download/v26.33/lantern-26.33.tar.gz"
  }
 }
