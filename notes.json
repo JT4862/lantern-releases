@@ -1,5 +1,17 @@
 {
  "versions": {
+  "26.44": {
+   "channel": "beta",
+   "date": "2026-12-11T23:54:07.066Z",
+   "commit": "6ef89fd",
+   "items": [
+    {
+     "title": "Lantern: CHECK NOW says what it found; TUNE TO THIS NOW on a net",
+     "points": [],
+     "pr": 211
+    }
+   ]
+  },
   "26.43": {
    "channel": "beta",
    "date": "2026-12-11T19:31:52.140Z",
