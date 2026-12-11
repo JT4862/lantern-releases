@@ -1,5 +1,17 @@
 {
  "versions": {
+  "26.43": {
+   "channel": "beta",
+   "date": "2026-12-11T19:31:52.140Z",
+   "commit": "39d9640",
+   "items": [
+    {
+     "title": "Lantern's maps on Protomaps (OpenStreetMap data), offline-ready",
+     "points": [],
+     "pr": 208
+    }
+   ]
+  },
   "26.41": {
    "channel": "beta",
    "date": "2026-12-11T16:32:51.590Z",
