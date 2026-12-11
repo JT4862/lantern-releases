@@ -1,5 +1,20 @@
 {
  "versions": {
+  "26.29": {
+   "channel": "beta",
+   "date": "2026-12-11T01:09:13.876Z",
+   "commit": "91ee62c",
+   "items": [
+    {
+     "title": "Only the radios connected through Lantern: no built-in FT-991A",
+     "points": [
+      "HF, CW and FT8 show only the radio you connected, never an FT-991A you don't have",
+      "A new Lantern starts with no radios: each one appears when you connect it"
+     ],
+     "pr": 193
+    }
+   ]
+  },
   "26.27": {
    "channel": "beta",
    "date": "2026-12-11T00:41:41.368Z",
