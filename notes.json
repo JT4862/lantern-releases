@@ -1,5 +1,22 @@
 {
  "versions": {
+  "26.32": {
+   "channel": "beta",
+   "date": "2026-12-11T01:44:31.014Z",
+   "commit": "6bade32",
+   "items": [
+    {
+     "title": "SDR waterfall: pinch to zoom, drag along the band; the gain menu works",
+     "points": [
+      "The SDR waterfall: pinch to zoom in on frequencies, drag left and right to move along the band, double-tap to see the whole band again",
+      "Drag past the edge of what the SDR hears and it retunes there when you let go",
+      "On a Mac, ctrl + scroll or a trackpad pinch zooms",
+      "The SDR's gain menu lists its gain steps again (it only showed \"auto\")"
+     ],
+     "pr": 196
+    }
+   ]
+  },
   "26.29": {
    "channel": "beta",
    "date": "2026-12-11T01:09:13.876Z",
