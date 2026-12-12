@@ -1,5 +1,17 @@
 {
  "versions": {
+  "26.69": {
+   "channel": "beta",
+   "date": "2026-12-12T15:43:55.678Z",
+   "commit": "feb599c",
+   "items": [
+    {
+     "title": "CI: unit tests and lint on the self-hosted runners",
+     "points": [],
+     "pr": 231
+    }
+   ]
+  },
   "26.66": {
    "channel": "beta",
    "date": "2026-12-12T15:40:12.160Z",
