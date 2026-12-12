@@ -1,5 +1,19 @@
 {
  "versions": {
+  "26.65": {
+   "channel": "beta",
+   "date": "2026-12-12T15:38:46.650Z",
+   "commit": "50fb3a1",
+   "items": [
+    {
+     "title": "CW page keeps only clips that look like real CW",
+     "points": [
+      "The CW page no longer saves short noise clips (ones that read only \"E\" or \"T\") for training. It now keeps the same clips as the always-on recorder."
+     ],
+     "pr": 230
+    }
+   ]
+  },
   "26.58": {
    "channel": "beta",
    "date": "2026-12-12T04:52:04.185Z",
