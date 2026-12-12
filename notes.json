@@ -1,5 +1,17 @@
 {
  "versions": {
+  "26.58": {
+   "channel": "beta",
+   "date": "2026-12-12T04:52:04.185Z",
+   "commit": "8b0dcd0",
+   "items": [
+    {
+     "title": "Word timing: wait for three quiet minutes before starting",
+     "points": [],
+     "pr": 222
+    }
+   ]
+  },
   "26.57": {
    "channel": "beta",
    "date": "2026-12-12T04:33:07.160Z",
