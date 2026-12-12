@@ -1,5 +1,17 @@
 {
  "versions": {
+  "26.46": {
+   "channel": "beta",
+   "date": "2026-12-12T00:22:01.759Z",
+   "commit": "5a0bacf",
+   "items": [
+    {
+     "title": "Lantern: live captions as a net is said; repeater buttons get their labels back",
+     "points": [],
+     "pr": 213
+    }
+   ]
+  },
   "26.45": {
    "channel": "beta",
    "date": "2026-12-12T00:05:42.632Z",
