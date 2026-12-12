@@ -1,5 +1,20 @@
 {
  "versions": {
+  "26.95": {
+   "channel": "beta",
+   "date": "2026-12-12T17:56:41.686Z",
+   "commit": "f176284",
+   "items": [
+    {
+     "title": "FT8 recorded with no page open: the server's own FT8 decoder",
+     "points": [
+      "Lantern now records FT8 by itself: leave a radio on an FT8 frequency (14.074, 7.074 ...) in DATA mode and History keeps every slot's decodes and the audio, with no page open.",
+      "It pauses while the recordings drive is unplugged."
+     ],
+     "pr": 246
+    }
+   ]
+  },
   "26.92": {
    "channel": "beta",
    "date": "2026-12-12T17:38:41.664Z",
