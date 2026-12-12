@@ -1,5 +1,19 @@
 {
  "versions": {
+  "26.71": {
+   "channel": "beta",
+   "date": "2026-12-12T16:12:45.967Z",
+   "commit": "1309389",
+   "items": [
+    {
+     "title": "CW recorder core tests: 20 s timeout",
+     "points": [
+      "Nothing to test: a test-only change."
+     ],
+     "pr": 236
+    }
+   ]
+  },
   "26.69": {
    "channel": "beta",
    "date": "2026-12-12T15:43:55.678Z",
