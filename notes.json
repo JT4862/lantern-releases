@@ -1,5 +1,17 @@
 {
  "versions": {
+  "26.55": {
+   "channel": "beta",
+   "date": "2026-12-12T04:14:03.172Z",
+   "commit": "738c658",
+   "items": [
+    {
+     "title": "Moonshine node: survive a deleted recording, and audio it can't keep up with",
+     "points": [],
+     "pr": 214
+    }
+   ]
+  },
   "26.54": {
    "channel": "beta",
    "date": "2026-12-12T04:04:14.665Z",
