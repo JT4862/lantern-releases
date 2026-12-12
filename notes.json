@@ -1,5 +1,17 @@
 {
  "versions": {
+  "26.54": {
+   "channel": "beta",
+   "date": "2026-12-12T04:04:14.665Z",
+   "commit": "4baee51",
+   "items": [
+    {
+     "title": "CI: Linux jobs on the self-hosted hamclock runner",
+     "points": [],
+     "pr": 218
+    }
+   ]
+  },
   "26.46": {
    "channel": "beta",
    "date": "2026-12-12T00:22:01.759Z",

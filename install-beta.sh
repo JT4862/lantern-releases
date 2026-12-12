@@ -87,7 +87,9 @@ case "$TRANSCRIPTION" in yes|y) TRANSCRIPTION=yes ;; *) TRANSCRIPTION=no ;; esac
 say "System packages"
 if command -v apt-get >/dev/null; then
   # libhamlib-utils: rigctl/rigctld, for radios Lantern has no driver of its own for (Settings > Radio).
-  pkgs=(curl ca-certificates xz-utils python3 python3-venv alsa-utils avahi-daemon python3-dbus libhamlib-utils)
+  # libatomic1: Node needs it and a minimal Ubuntu doesn't have it (found 2026-12-11 by the install test on a
+  # fresh container; GitHub's runner image happened to ship it, so it never showed).
+  pkgs=(curl ca-certificates xz-utils python3 python3-venv alsa-utils avahi-daemon python3-dbus libhamlib-utils libatomic1)
   missing=()
   for p in "${pkgs[@]}"; do dpkg -s "$p" >/dev/null 2>&1 || missing+=("$p"); done
   if [ ${#missing[@]} -gt 0 ]; then
