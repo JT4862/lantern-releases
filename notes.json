@@ -1,5 +1,17 @@
 {
  "versions": {
+  "26.92": {
+   "channel": "beta",
+   "date": "2026-12-12T17:38:41.664Z",
+   "commit": "12f2671",
+   "items": [
+    {
+     "title": "CI: fetch the WASM bundles before unit tests",
+     "points": [],
+     "pr": 255
+    }
+   ]
+  },
   "26.80": {
    "channel": "beta",
    "date": "2026-12-12T17:31:10.309Z",
