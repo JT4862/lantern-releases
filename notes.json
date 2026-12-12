@@ -1,5 +1,17 @@
 {
  "versions": {
+  "26.56": {
+   "channel": "beta",
+   "date": "2026-12-12T04:15:39.585Z",
+   "commit": "b6adb3b",
+   "items": [
+    {
+     "title": "lantern-release: retry the clone and push to lantern-releases",
+     "points": [],
+     "pr": 220
+    }
+   ]
+  },
   "26.55": {
    "channel": "beta",
    "date": "2026-12-12T04:14:03.172Z",
