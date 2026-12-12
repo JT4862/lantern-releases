@@ -1,5 +1,21 @@
 {
  "versions": {
+  "26.98": {
+   "channel": "beta",
+   "date": "2026-12-12T18:03:05.824Z",
+   "commit": "e5b153a",
+   "items": [
+    {
+     "title": "Weather radio, phase 1: SAME alerts and the 1050 Hz alarm, no live transcription",
+     "points": [
+      "Tune a radio to a NOAA Weather Radio channel (162.400 to 162.550): Lantern no longer tries to transcribe it. It listens for weather alerts instead and shows them in the header, even with no internet.",
+      "A warning for your own county sounds a short alarm on open Lantern pages. Settings > Radios > WEATHER RADIO turns warnings and watches on or off.",
+      "History > WX keeps the alerts heard, with the audio around them."
+     ],
+     "pr": 252
+    }
+   ]
+  },
   "26.95": {
    "channel": "beta",
    "date": "2026-12-12T17:56:41.686Z",
