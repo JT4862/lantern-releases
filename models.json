@@ -32,6 +32,20 @@
    "needs": null,
    "notes": "US call sign book from the FCC license file of Sun Dec  6 09:07:38 EST 2026",
    "date": "2026-12-10T18:21:36.304Z"
+  },
+  "moonshine-net-small": {
+   "name": "moonshine-net-small",
+   "version": 1,
+   "file": "lantern-model-moonshine-net-small-1.tar.gz",
+   "sha256": "46f84758c24ab135fdc8ffb386b291737b8300302d25db99d21d9344a2bdfe46",
+   "size": 219334083,
+   "url": "https://github.com/JT4862/lantern-releases/releases/download/model-moonshine-net-small-v1/lantern-model-moonshine-net-small-1.tar.gz",
+   "needs": "whisper-node",
+   "notes": "Moonshine Streaming small fine-tuned on net overs; transcribes while the station talks",
+   "date": "2026-12-12T00:02:02.688Z",
+   "pip": [
+    "moonshine-voice==0.1.6"
+   ]
   }
  }
 }
