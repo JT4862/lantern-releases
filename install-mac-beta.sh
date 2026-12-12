@@ -225,7 +225,7 @@ fi
 # ------------------------------------------------------------------ transcription (optional)
 if [ "$TRANSCRIPTION" = yes ]; then
   say "Transcription"
-  "$VENV/bin/pip" install -q faster-whisper
+  "$VENV/bin/pip" install -q faster-whisper moonshine-voice  # Moonshine takes over with its model pack
   echo "ready; its trained model arrives with the updater below"
 fi
 

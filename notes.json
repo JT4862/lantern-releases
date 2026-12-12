@@ -1,5 +1,17 @@
 {
  "versions": {
+  "26.45": {
+   "channel": "beta",
+   "date": "2026-12-12T00:05:42.632Z",
+   "commit": "4ddcf78",
+   "items": [
+    {
+     "title": "Lantern transcribes on Moonshine Streaming, live while the station talks",
+     "points": [],
+     "pr": 212
+    }
+   ]
+  },
   "26.44": {
    "channel": "beta",
    "date": "2026-12-11T23:54:07.066Z",

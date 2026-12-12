@@ -235,7 +235,8 @@ if [ "$TRANSCRIPTION" = yes ]; then
   VENV="$HOME/radio-node/.venv-whisper"
   [ -x "$VENV/bin/python" ] || python3 -m venv "$VENV"
   "$VENV/bin/pip" install -q --upgrade pip
-  "$VENV/bin/pip" install -q faster-whisper
+  # Whisper, and Moonshine, which takes over once its model pack arrives (whisper_node.py, 2026-12-11)
+  "$VENV/bin/pip" install -q faster-whisper moonshine-voice
   echo "ready; its trained model arrives with the updater below"
   UNITS+=(whisper-node)
 fi
