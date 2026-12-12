@@ -1,5 +1,17 @@
 {
  "versions": {
+  "26.57": {
+   "channel": "beta",
+   "date": "2026-12-12T04:33:07.160Z",
+   "commit": "f34f393",
+   "items": [
+    {
+     "title": "CI: Mac jobs on a fresh macOS VM on the Mac Studio",
+     "points": [],
+     "pr": 221
+    }
+   ]
+  },
   "26.56": {
    "channel": "beta",
    "date": "2026-12-12T04:15:39.585Z",
