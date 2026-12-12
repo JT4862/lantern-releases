@@ -1,5 +1,20 @@
 {
  "versions": {
+  "26.75": {
+   "channel": "beta",
+   "date": "2026-12-12T16:19:36.667Z",
+   "commit": "ed25267",
+   "items": [
+    {
+     "title": "Recordings folder for training audio; pause when its drive is gone",
+     "points": [
+      "Settings > Station > RECORDINGS: pick an external drive for CW recordings (History's CW sessions and the CW training clips). On a drive Lantern may use up to a quarter of its free space; on the station's own disk it stops at 20 GB.",
+      "If that drive is unplugged, CW recording pauses (REC PAUSED on the CW page, a note in History) and starts again by itself when the drive is back. Nothing is saved to the internal disk meanwhile."
+     ],
+     "pr": 240
+    }
+   ]
+  },
   "26.71": {
    "channel": "beta",
    "date": "2026-12-12T16:12:45.967Z",
