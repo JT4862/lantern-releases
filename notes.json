@@ -1,5 +1,17 @@
 {
  "versions": {
+  "26.80": {
+   "channel": "beta",
+   "date": "2026-12-12T17:31:10.309Z",
+   "commit": "63edd5b",
+   "items": [
+    {
+     "title": "CI: a beta publishes only after lint and unit tests pass",
+     "points": [],
+     "pr": 250
+    }
+   ]
+  },
   "26.79": {
    "channel": "beta",
    "date": "2026-12-12T16:22:17.822Z",
