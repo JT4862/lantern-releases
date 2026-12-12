@@ -1,5 +1,19 @@
 {
  "versions": {
+  "26.66": {
+   "channel": "beta",
+   "date": "2026-12-12T15:40:12.160Z",
+   "commit": "26f6e59",
+   "items": [
+    {
+     "title": "Fix the flaky cwnet off-centre tone test",
+     "points": [
+      "Nothing to test: a test-only change."
+     ],
+     "pr": 232
+    }
+   ]
+  },
   "26.65": {
    "channel": "beta",
    "date": "2026-12-12T15:38:46.650Z",
