@@ -1,5 +1,17 @@
 {
  "versions": {
+  "26.133": {
+   "channel": "beta",
+   "date": "2026-12-13T15:54:20.353Z",
+   "commit": "0eaaabd",
+   "items": [
+    {
+     "title": "Maps M3: build and publish the offline map pack (lantern-maps.sh)",
+     "points": [],
+     "pr": 297
+    }
+   ]
+  },
   "26.132": {
    "channel": "beta",
    "date": "2026-12-13T15:48:43.627Z",
