@@ -1,5 +1,17 @@
 {
  "versions": {
+  "26.131": {
+   "channel": "beta",
+   "date": "2026-12-13T15:43:15.283Z",
+   "commit": "d0a6884",
+   "items": [
+    {
+     "title": "Maps M1: the box serves map tiles one at a time, from offline packs first",
+     "points": [],
+     "pr": 294
+    }
+   ]
+  },
   "26.130": {
    "channel": "beta",
    "date": "2026-12-13T15:37:26.257Z",
