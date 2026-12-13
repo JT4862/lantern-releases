@@ -1,5 +1,17 @@
 {
  "versions": {
+  "26.127": {
+   "channel": "beta",
+   "date": "2026-12-13T15:04:25.898Z",
+   "commit": "4f0279a",
+   "items": [
+    {
+     "title": "Maps say when they need internet; the log form fits its date and band chip",
+     "points": [],
+     "pr": 291
+    }
+   ]
+  },
   "26.126": {
    "channel": "beta",
    "date": "2026-12-13T14:58:56.431Z",
