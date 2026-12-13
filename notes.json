@@ -1,5 +1,17 @@
 {
  "versions": {
+  "26.128": {
+   "channel": "beta",
+   "date": "2026-12-13T15:09:53.978Z",
+   "commit": "f4ea75e",
+   "items": [
+    {
+     "title": "Lantern's fonts served from the box: no Google Fonts request; new CSS in its own files",
+     "points": [],
+     "pr": 292
+    }
+   ]
+  },
   "26.127": {
    "channel": "beta",
    "date": "2026-12-13T15:04:25.898Z",
