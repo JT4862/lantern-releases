@@ -1,5 +1,17 @@
 {
  "versions": {
+  "26.130": {
+   "channel": "beta",
+   "date": "2026-12-13T15:37:26.257Z",
+   "commit": "8e8dec0",
+   "items": [
+    {
+     "title": "You-are-here: the dot from the server goes on time even when nothing re-renders",
+     "points": [],
+     "pr": 295
+    }
+   ]
+  },
   "26.129": {
    "channel": "beta",
    "date": "2026-12-13T15:19:05.168Z",
