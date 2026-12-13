@@ -46,6 +46,20 @@
    "pip": [
     "moonshine-voice==0.1.6"
    ]
+  },
+  "moonshine-weather-small": {
+   "name": "moonshine-weather-small",
+   "version": 1,
+   "file": "lantern-model-moonshine-weather-small-1.tar.gz",
+   "sha256": "0ad2cc436514250aa107dc9f205df4cf32f1ebbae74a823fa1c2c815aa99aa0c",
+   "size": 125645390,
+   "url": "https://github.com/JT4862/lantern-releases/releases/download/model-moonshine-weather-small-v1/lantern-model-moonshine-weather-small-1.tar.gz",
+   "needs": "whisper-node",
+   "notes": "stock Moonshine small-streaming English by Moonshine AI (github.com/moonshine-ai/moonshine), MIT, unchanged; for NOAA weather radio, one pass, key terms off",
+   "date": "2026-12-13T01:52:22.571Z",
+   "pip": [
+    "moonshine-voice==0.1.6"
+   ]
   }
  }
 }
