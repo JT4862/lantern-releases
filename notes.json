@@ -1,5 +1,17 @@
 {
  "versions": {
+  "26.134": {
+   "channel": "beta",
+   "date": "2026-12-13T16:04:51.085Z",
+   "commit": "7bcbe3a",
+   "items": [
+    {
+     "title": "Commit hook: .husky/pre-commit is executable again, so lint-staged runs on commits",
+     "points": [],
+     "pr": 299
+    }
+   ]
+  },
   "26.133": {
    "channel": "beta",
    "date": "2026-12-13T15:54:20.353Z",
