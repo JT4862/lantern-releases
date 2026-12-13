@@ -1,5 +1,20 @@
 {
  "versions": {
+  "26.107": {
+   "channel": "beta",
+   "date": "2026-12-13T02:34:30.164Z",
+   "commit": "5e8950b",
+   "items": [
+    {
+     "title": "Load guard: the recorders shed their own work on a busy Pi",
+     "points": [
+      "Settings > Station > RECORDERS shows what the CW, FT8 and weather recorders are doing.",
+      "If the box gets too busy (a Pi on a busy band during a net), Lantern pauses FT8 recording first, then CW's second decoder, so the radio's audio and AI LISTEN keep up, and says so there. They come back by themselves once it's calm."
+     ],
+     "pr": 257
+    }
+   ]
+  },
   "26.102": {
    "channel": "beta",
    "date": "2026-12-13T02:20:46.313Z",
