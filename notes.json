@@ -1,5 +1,17 @@
 {
  "versions": {
+  "26.132": {
+   "channel": "beta",
+   "date": "2026-12-13T15:48:43.627Z",
+   "commit": "36acb3d",
+   "items": [
+    {
+     "title": "Maps M2: the offline map pack downloads when the owner taps DOWNLOAD",
+     "points": [],
+     "pr": 296
+    }
+   ]
+  },
   "26.131": {
    "channel": "beta",
    "date": "2026-12-13T15:43:15.283Z",
