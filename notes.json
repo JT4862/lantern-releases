@@ -1,5 +1,26 @@
 {
  "versions": {
+  "26.126": {
+   "channel": "beta",
+   "date": "2026-12-13T14:58:56.431Z",
+   "commit": "991117e",
+   "items": [
+    {
+     "title": "Auto-switch on screen: toasts and a chime on every page, a strip on U/V",
+     "points": [
+      "Toasts on every page.",
+      "\"Switched to Kewaskum 444.575, 8 mi\" with a chime.",
+      "\"Auto-switch paused. You tuned the radio to 146.520 by hand.\" with a softer chime.",
+      "Errors.",
+      "Each event shows once, by its id (new in #288). Nothing from before the page opened counts as news. Toasts stay 10 s, long enough to glance at from the driver's seat.",
+      "A heads-up before a switch, counting down between polls:",
+      "\"Switching to Kewaskum 444.575 (8 mi) in 12 s\" after a switch, while it waits out the 30 s between switches;",
+      "\"Next: … Switching after 8 s of quiet\" while waiting for quiet;"
+     ],
+     "pr": 290
+    }
+   ]
+  },
   "26.125": {
    "channel": "beta",
    "date": "2026-12-13T14:47:21.518Z",
