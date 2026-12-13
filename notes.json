@@ -1,5 +1,17 @@
 {
  "versions": {
+  "26.151": {
+   "channel": "beta",
+   "date": "2026-12-13T20:48:03.999Z",
+   "commit": "d61c933",
+   "items": [
+    {
+     "title": "Load guard: the FT8 decoder's slot times in /api/station/recorders",
+     "points": [],
+     "pr": 308
+    }
+   ]
+  },
   "26.145": {
    "channel": "beta",
    "date": "2026-12-13T17:05:17.794Z",
