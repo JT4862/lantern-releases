@@ -1,5 +1,17 @@
 {
  "versions": {
+  "26.112": {
+   "channel": "beta",
+   "date": "2026-12-13T03:38:05.466Z",
+   "commit": "e3b540d",
+   "items": [
+    {
+     "title": "Weather radio: alarms for US stations, a county typed in Settings, LOOK UP AGAIN",
+     "points": [],
+     "pr": 274
+    }
+   ]
+  },
   "26.111": {
    "channel": "beta",
    "date": "2026-12-13T03:31:34.809Z",
