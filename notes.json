@@ -1,5 +1,17 @@
 {
  "versions": {
+  "26.125": {
+   "channel": "beta",
+   "date": "2026-12-13T14:47:21.518Z",
+   "commit": "168342f",
+   "items": [
+    {
+     "title": "Auto-switch: keep switching after a key-up, see past an open squelch, wait at most 5 min",
+     "points": [],
+     "pr": 288
+    }
+   ]
+  },
   "26.115": {
    "channel": "beta",
    "date": "2026-12-13T03:43:30.940Z",
