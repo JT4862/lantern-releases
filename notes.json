@@ -1,5 +1,17 @@
 {
  "versions": {
+  "26.115": {
+   "channel": "beta",
+   "date": "2026-12-13T03:43:30.940Z",
+   "commit": "3d5b52b",
+   "items": [
+    {
+     "title": "lantern-model.sh: relist an existing release's pack, and never reuse a release's number",
+     "points": [],
+     "pr": 279
+    }
+   ]
+  },
   "26.112": {
    "channel": "beta",
    "date": "2026-12-13T03:38:05.466Z",
