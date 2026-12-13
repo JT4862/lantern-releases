@@ -1,5 +1,17 @@
 {
  "versions": {
+  "26.129": {
+   "channel": "beta",
+   "date": "2026-12-13T15:19:05.168Z",
+   "commit": "57ea8a0",
+   "items": [
+    {
+     "title": "Maps: a live \"you are here\" dot, followed on the U/V heard map",
+     "points": [],
+     "pr": 293
+    }
+   ]
+  },
   "26.128": {
    "channel": "beta",
    "date": "2026-12-13T15:09:53.978Z",
