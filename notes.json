@@ -1,5 +1,17 @@
 {
  "versions": {
+  "26.111": {
+   "channel": "beta",
+   "date": "2026-12-13T03:31:34.809Z",
+   "commit": "7177a27",
+   "items": [
+    {
+     "title": "Model packs only where a feature wants them, one restart per service",
+     "points": [],
+     "pr": 275
+    }
+   ]
+  },
   "26.110": {
    "channel": "beta",
    "date": "2026-12-13T03:20:23.501Z",
