@@ -1,0 +1,26 @@
+{
+ "name": "offline-maps",
+ "version": "2026-12-11",
+ "title": "Continental US (zoom 12) + world overview (zoom 5)",
+ "date": "2026-12-13T15:38:12.737Z",
+ "files": [
+  {
+   "name": "conus-z12.pmtiles",
+   "url": "https://github.com/JT4862/lantern-releases/releases/download/maps-2026-12-11/conus-z12.pmtiles",
+   "sha256": "fb2422e3838822804ff3ca740684f68f9766aa987bb3d00d77bea1c1fc3b42f2",
+   "size": 1606135217
+  },
+  {
+   "name": "world-z5.pmtiles",
+   "url": "https://github.com/JT4862/lantern-releases/releases/download/maps-2026-12-11/world-z5.pmtiles",
+   "sha256": "99240f30f198edea459ef507d3ceadc22e7b3c93747222a7c7853500ad2736b7",
+   "size": 15054021
+  },
+  {
+   "name": "NOTICE.txt",
+   "url": "https://github.com/JT4862/lantern-releases/releases/download/maps-2026-12-11/NOTICE.txt",
+   "sha256": "5a07667222f1b734edbf053fedecc34c55a49579e8e2afd407ba3952e68cee83",
+   "size": 621
+  }
+ ]
+}
