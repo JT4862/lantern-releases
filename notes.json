@@ -1,5 +1,17 @@
 {
  "versions": {
+  "26.110": {
+   "channel": "beta",
+   "date": "2026-12-13T03:20:23.501Z",
+   "commit": "c8d21d0",
+   "items": [
+    {
+     "title": "CI: run the Python unit tests (radio-node, Beacon power-check solver)",
+     "points": [],
+     "pr": 276
+    }
+   ]
+  },
   "26.107": {
    "channel": "beta",
    "date": "2026-12-13T02:34:30.164Z",
