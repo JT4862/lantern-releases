@@ -1,5 +1,19 @@
 {
  "versions": {
+  "26.102": {
+   "channel": "beta",
+   "date": "2026-12-13T02:20:46.313Z",
+   "commit": "3a5c3bd",
+   "items": [
+    {
+     "title": "Weather radio, phase 2: the Weather Service's own text on the FM page",
+     "points": [
+      "Tune a radio to a NOAA Weather Radio channel on the FM page: a WEATHER RADIO panel shows the alerts heard on the air and, with internet, the Weather Service's forecast for your zone, the hazardous weather outlook, and the marine forecast wh"
+     ],
+     "pr": 254
+    }
+   ]
+  },
   "26.98": {
    "channel": "beta",
    "date": "2026-12-12T18:03:05.824Z",
