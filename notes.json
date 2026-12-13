@@ -1,5 +1,17 @@
 {
  "versions": {
+  "26.143": {
+   "channel": "beta",
+   "date": "2026-12-13T16:54:01.861Z",
+   "commit": "2cf1905",
+   "items": [
+    {
+     "title": "check-package: any node: specifier is Node's own (unblocks the release)",
+     "points": [],
+     "pr": 311
+    }
+   ]
+  },
   "26.137": {
    "channel": "beta",
    "date": "2026-12-13T16:35:17.599Z",
