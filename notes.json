@@ -1,5 +1,17 @@
 {
  "versions": {
+  "26.145": {
+   "channel": "beta",
+   "date": "2026-12-13T17:05:17.794Z",
+   "commit": "9d6d969",
+   "items": [
+    {
+     "title": "CI: Lantern's workflows run the Node every box runs (26), from one .nvmrc",
+     "points": [],
+     "pr": 312
+    }
+   ]
+  },
   "26.143": {
    "channel": "beta",
    "date": "2026-12-13T16:54:01.861Z",
