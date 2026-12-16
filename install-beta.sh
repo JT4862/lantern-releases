@@ -94,8 +94,20 @@ if command -v apt-get >/dev/null; then
   for p in "${pkgs[@]}"; do dpkg -s "$p" >/dev/null 2>&1 || missing+=("$p"); done
   if [ ${#missing[@]} -gt 0 ]; then
     echo "installing: ${missing[*]}"
-    sudo apt-get update -qq
-    sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq "${missing[@]}" >/dev/null
+    # Tried again after a wait (2026-12-16): while Ubuntu updates its download servers, the package list and the
+    # packages don't match for a few minutes ("Mirror sync in progress?", 404), and one miss ended the install.
+    for try in 1 2 3 4 5; do
+      if sudo apt-get update -qq &&
+        sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq "${missing[@]}" >/dev/null; then
+        break
+      fi
+      if [ "$try" = 5 ]; then
+        echo "The system packages couldn't be installed (the reason is above). Run the installer again later: it picks up where it stopped." >&2
+        exit 1
+      fi
+      echo "That didn't work (try $try of 5). Trying again in 60 seconds."
+      sleep 60
+    done
   else
     echo "all there"
   fi

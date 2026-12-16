@@ -1,5 +1,17 @@
 {
  "versions": {
+  "26.176": {
+   "channel": "beta",
+   "date": "2026-12-16T18:31:26.458Z",
+   "commit": "162e478",
+   "items": [
+    {
+     "title": "The package carries its license notices; Settings says what Lantern is made of",
+     "points": [],
+     "pr": 340
+    }
+   ]
+  },
   "26.151": {
    "channel": "beta",
    "date": "2026-12-13T20:48:03.999Z",
