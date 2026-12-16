@@ -1,5 +1,17 @@
 {
  "versions": {
+  "26.179": {
+   "channel": "beta",
+   "date": "2026-12-16T19:21:06.459Z",
+   "commit": "531bc66",
+   "items": [
+    {
+     "title": "FT8: our own copy of the decoder, instead of downloading it on every build",
+     "points": [],
+     "pr": 343
+    }
+   ]
+  },
   "26.176": {
    "channel": "beta",
    "date": "2026-12-16T18:31:26.458Z",
