@@ -1,5 +1,17 @@
 {
  "versions": {
+  "26.193": {
+   "channel": "beta",
+   "date": "2026-12-16T23:35:43.269Z",
+   "commit": "1eef329",
+   "items": [
+    {
+     "title": "Updater: npm or pip running out of time is a slow line, not a bad version",
+     "points": [],
+     "pr": 357
+    }
+   ]
+  },
   "26.192": {
    "channel": "beta",
    "date": "2026-12-16T23:22:33.513Z",
@@ -1004,18 +1016,6 @@
      "title": "Lantern for Linux: one installer for your own Pi or any Debian-family computer",
      "points": [],
      "pr": 171
-    }
-   ]
-  },
-  "26.6": {
-   "channel": "beta",
-   "date": "2026-12-10T15:06:06Z",
-   "commit": "9271fec",
-   "items": [
-    {
-     "title": "Model packer drops macOS ._ files inside the model folder too",
-     "points": [],
-     "pr": 170
     }
    ]
   }
