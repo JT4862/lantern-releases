@@ -1,5 +1,17 @@
 {
  "versions": {
+  "26.194": {
+   "channel": "beta",
+   "date": "2026-12-16T23:41:14.938Z",
+   "commit": "e7f25bc",
+   "items": [
+    {
+     "title": "The server parts Lantern never asks for are gone; 150 MB less memory",
+     "points": [],
+     "pr": 358
+    }
+   ]
+  },
   "26.193": {
    "channel": "beta",
    "date": "2026-12-16T23:35:43.269Z",
@@ -1004,18 +1016,6 @@
      "title": "Lantern for Mac: installer, plus the radio programs and updater on macOS",
      "points": [],
      "pr": 172
-    }
-   ]
-  },
-  "26.7": {
-   "channel": "beta",
-   "date": "2026-12-10T15:08:09Z",
-   "commit": "cfbddec",
-   "items": [
-    {
-     "title": "Lantern for Linux: one installer for your own Pi or any Debian-family computer",
-     "points": [],
-     "pr": 171
     }
    ]
   }
