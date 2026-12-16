@@ -1,5 +1,17 @@
 {
  "versions": {
+  "26.192": {
+   "channel": "beta",
+   "date": "2026-12-16T23:22:33.513Z",
+   "commit": "d00df3f",
+   "items": [
+    {
+     "title": "Installers and updater: downloads go on after a dropped connection",
+     "points": [],
+     "pr": 356
+    }
+   ]
+  },
   "26.191": {
    "channel": "beta",
    "date": "2026-12-16T22:55:26.733Z",
@@ -1004,18 +1016,6 @@
      "title": "Model packer drops macOS ._ files inside the model folder too",
      "points": [],
      "pr": 170
-    }
-   ]
-  },
-  "26.5": {
-   "channel": "beta",
-   "date": "2026-12-10T14:56:23Z",
-   "commit": "01db198",
-   "items": [
-    {
-     "title": "Packs: no macOS ._ files (a box rightly refused cwnet v1 for one)",
-     "points": [],
-     "pr": 169
     }
    ]
   }

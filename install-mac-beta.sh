@@ -17,6 +17,7 @@
 # Works with the bash every Mac has (3.2).
 set -euo pipefail
 
+{ # Read to the end before anything runs: "curl ... | bash" on a connection that drops then does nothing, not half.
 RELEASES="${LANTERN_RELEASES_URL:-https://raw.githubusercontent.com/JT4862/lantern-releases/main}"
 NODE_MAJOR=26
 # Python, from python-build-standalone (a self-contained build: a Mac has no Python of its own).
@@ -46,8 +47,72 @@ ask() { # ask "question" default -> answer; reads the terminal, also through cur
   read -r -p "$q${d:+ [$d]}: " a < /dev/tty || true
   echo "${a:-$d}"
 }
-sha() { shasum -a 256 "$1" | cut -d' ' -f1; }
 upper() { echo "$1" | tr '[:lower:]' '[:upper:]'; }
+
+# ------------------------------------------------------------------ downloads
+# A weak connection drops (2026-12-16: "curl: (56) Failure when receiving data" ended an install). Each download is
+# tried again, going on from where it stopped if the server allows it, until six tries in a row bring nothing new.
+# Parts stay in $DL, so running the installer again goes on from there too. Both installers have these same lines.
+DL="$HOME/.cache/lantern-install"
+AGAIN="Nothing is broken. Check the internet connection and run the installer again: that's safe, and it keeps what it already has."
+size_of() { if [ -f "$1" ]; then wc -c < "$1" | tr -d ' '; else echo 0; fi; }
+sha_of() { if command -v sha256sum >/dev/null; then sha256sum "$1"; else shasum -a 256 "$1"; fi | cut -d' ' -f1; }
+curl_said() { # curl_said EXIT-CODE HTTP-CODE: in plain words
+  case "$1" in
+    5|6) echo "the server can't be found (no internet?)" ;;
+    7) echo "the server isn't answering" ;;
+    28) echo "the connection stalled" ;;
+    22) echo "the server answered with an error ($2)" ;;
+    35|60) echo "no secure connection (is this computer's date and time right?)" ;;
+    *) echo "the connection dropped" ;;
+  esac
+}
+get() { # get "what it is" URL FILE [SHA256]: the whole file, checked, or the installer stops and says why
+  local what="$1" url="$2" file="$3" want="${4:-}" most=0 misses=0 bad=0 rc code why now secs far
+  mkdir -p "$DL"
+  while :; do
+    if [ -z "$want" ]; then rm -f "$file"; # nothing to check it by: always from the start
+    elif [ -f "$file" ] && [ "$(sha_of "$file")" = "$want" ]; then return 0; fi
+    rc=0
+    code="$(curl -fsL --connect-timeout 20 --speed-limit 100 --speed-time 45 -C - -o "$file" -w '%{http_code}' "$url")" || rc=$?
+    now="$(size_of "$file")"
+    if [ "$rc" = 0 ]; then
+      if [ -z "$want" ] || [ "$(sha_of "$file")" = "$want" ]; then return 0; fi
+      rm -f "$file"; bad=$((bad + 1)); now=0
+      [ "$bad" -lt 3 ] || die "$what arrived damaged three times (its checksum doesn't match), so it wasn't used. $AGAIN"
+      echo "$what arrived damaged (its checksum doesn't match). Getting it again."
+      continue
+    fi
+    why="$(curl_said "$rc" "$code")"
+    case "$rc:$code" in
+      23:*) die "$what couldn't be saved in $DL: is the disk full? Then run the installer again: that's safe." ;;
+      22:404|22:410) die "$what isn't on the server any more ($code): $url. Run the installer again later: that's safe." ;;
+      33:*|22:416|36:*) rm -f "$file"; now=0 ;; # this server can't go on from the middle
+    esac
+    if [ "$now" -gt "$most" ]; then most="$now"; misses=0; fi
+    misses=$((misses + 1))
+    [ "$misses" -le 6 ] || die "$what couldn't be downloaded: $why. $AGAIN"
+    case "$misses" in 1) secs=2 ;; 2) secs=5 ;; 3) secs=10 ;; 4) secs=20 ;; *) secs=30 ;; esac
+    if [ -n "$want" ] && [ "$now" -gt 0 ]; then
+      if [ "$now" -lt 1000000 ]; then far="$((now / 1000)) KB"; else far="$((now / 1000000)) MB"; fi
+      echo "$what: $why after $far. Going on from there in $secs seconds."
+    else
+      echo "$what: $why. Trying again in $secs seconds."
+    fi
+    sleep "$secs"
+  done
+}
+try_again() { # try_again "what it is" COMMAND...: for npm and pip, which do their own downloading
+  local what="$1" try
+  shift
+  for try in 1 2 3 4; do
+    if "$@"; then return 0; fi
+    [ "$try" = 4 ] || { echo "$what: that didn't work. Trying again in $((try * 10)) seconds."; sleep $((try * 10)); }
+  done
+  die "$what couldn't be installed (the reason is above). $AGAIN"
+}
+export npm_config_fetch_retries=5 PIP_RETRIES=10 PIP_RESUME_RETRIES=20
+# ------------------------------------------------------------------ (end of downloads)
 
 # ------------------------------------------------------------------ checks
 [ "$(uname -s)" = Darwin ] || die "this installer is for a Mac (Linux and Windows have their own)"
@@ -92,16 +157,16 @@ if [ -x "$NODE" ] && [ "$("$NODE" -p 'process.versions.node.split(".")[0]')" -ge
   echo "already there: $("$NODE" -v)"
 else
   base="https://nodejs.org/dist/latest-v${NODE_MAJOR}.x"
-  sums="$(curl -fsSL "$base/SHASUMS256.txt")"
+  get "The list of Node.js checksums" "$base/SHASUMS256.txt" "$DL/node-sums.txt"
+  sums="$(cat "$DL/node-sums.txt")"
   file="$(echo "$sums" | awk '{print $2}' | grep -E "^node-v[0-9.]+-darwin-${NODE_ARCH}\.tar\.gz$" | head -1)"
   [ -n "$file" ] || die "no Node.js $NODE_MAJOR build for darwin-$NODE_ARCH"
+  get "Node.js" "$base/$file" "$DL/$file" "$(echo "$sums" | awk -v f="$file" '$2 == f {print $1}')"
   tmp="$(mktemp -d)"
-  curl -fsSL -o "$tmp/$file" "$base/$file"
-  [ "$(sha "$tmp/$file")" = "$(echo "$sums" | awk -v f="$file" '$2 == f {print $1}')" ] || die "the Node.js download's checksum doesn't match"
   mkdir -p "$HOME/.local"
   [ -d "$HOME/.local/node" ] && mv "$HOME/.local/node" "$tmp/node-old"
   mkdir -p "$HOME/.local/node"
-  tar -xzf "$tmp/$file" -C "$HOME/.local/node" --strip-components=1
+  tar -xzf "$DL/$file" -C "$HOME/.local/node" --strip-components=1
   echo "installed $("$NODE" -v)"
 fi
 export PATH="$HOME/.local/node/bin:$PATH"
@@ -114,18 +179,20 @@ if [ -x "$PY" ] && "$PY" -c 'import sys; sys.exit(0 if sys.version_info >= (3, 1
 else
   file="cpython-${PY_VERSION}+${PY_RELEASE}-${PY_ARCH}-apple-darwin-install_only.tar.gz"
   base="https://github.com/astral-sh/python-build-standalone/releases/download/${PY_RELEASE}"
+  get "The list of Python checksums" "$base/SHA256SUMS" "$DL/python-sums.txt"
+  want="$(awk -v f="$file" '$2 == f {print $1}' "$DL/python-sums.txt")"
+  [ -n "$want" ] || die "no checksum for $file on the server"
+  get "Python" "$base/$file" "$DL/$file" "$want"
   tmp="$(mktemp -d)"
-  curl -fsSL -o "$tmp/$file" "$base/$file"
-  want="$(curl -fsSL "$base/SHA256SUMS" | awk -v f="$file" '$2 == f {print $1}')"
-  [ -n "$want" ] && [ "$(sha "$tmp/$file")" = "$want" ] || die "the Python download's checksum doesn't match"
   [ -d "$HOME/.local/python" ] && mv "$HOME/.local/python" "$tmp/python-old"
-  tar -xzf "$tmp/$file" -C "$HOME/.local"   # unpacks as ~/.local/python
+  tar -xzf "$DL/$file" -C "$HOME/.local"   # unpacks as ~/.local/python
   echo "installed $("$PY" --version)"
 fi
 
 # ------------------------------------------------------------------ Lantern itself
 say "Lantern ($CHANNEL channel)"
-channels="$(curl -fsSL "$RELEASES/channels.json")" || die "can't reach Lantern's releases (online?)"
+get "The list of Lantern versions" "$RELEASES/channels.json" "$DL/channels.json"
+channels="$(cat "$DL/channels.json")"
 pick() { echo "$channels" | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{const e=JSON.parse(s)[process.argv[1]];if(e)console.log([e.version,e.url,e.sha256].join(" "))})' "$1"; }
 offer="$(pick "$CHANNEL")"
 if [ -z "$offer" ] && [ "$CHANNEL" = stable ]; then
@@ -137,23 +204,23 @@ read -r VERSION URL SHA <<< "$offer"
 if [ -f "$HOME/lantern/lantern-version.json" ]; then
   echo "already installed: $(node -p 'require(process.argv[1]).version' "$HOME/lantern/lantern-version.json") (the updater keeps it current)"
 else
+  get "Lantern $VERSION" "$URL" "$DL/lantern-$VERSION.tar.gz" "$SHA"
   tmp="$(mktemp -d)"
-  curl -fsSL -o "$tmp/lantern.tar.gz" "$URL"
-  [ "$(sha "$tmp/lantern.tar.gz")" = "$SHA" ] || die "the Lantern download's checksum doesn't match"
-  tar -xzf "$tmp/lantern.tar.gz" -C "$tmp"
+  tar -xzf "$DL/lantern-$VERSION.tar.gz" -C "$tmp"
   mv "$tmp/lantern" "$HOME/lantern"
   echo "installed $VERSION"
 fi
 echo "installing Lantern's dependencies (a minute or two)"
-(cd "$HOME/lantern" && npm ci --omit=dev --ignore-scripts --no-audit --no-fund --loglevel=error)
+deps() (cd "$HOME/lantern" && npm ci --omit=dev --ignore-scripts --no-audit --no-fund --loglevel=error)
+try_again "Lantern's dependencies" deps
 
 # The radio programs, the updater and their Python: ~/radio-node (the updater keeps the programs current).
 mkdir -p "$HOME/radio-node"
 cp "$HOME"/lantern/radio-node/*.py "$HOME"/lantern/radio-node/*.sh "$HOME/radio-node/"
 VENV="$HOME/radio-node/.venv"
 [ -x "$VENV/bin/python" ] || "$PY" -m venv "$VENV"
-"$VENV/bin/pip" install -q --upgrade pip
-"$VENV/bin/pip" install -q sounddevice numpy  # a radio's audio through CoreAudio (mac_audio.py)
+try_again "pip" "$VENV/bin/pip" install -q --upgrade pip
+try_again "The radio audio programs" "$VENV/bin/pip" install -q sounddevice numpy  # a radio's audio through CoreAudio (mac_audio.py)
 
 # ------------------------------------------------------------------ settings
 say "Settings"
@@ -225,7 +292,7 @@ fi
 # ------------------------------------------------------------------ transcription (optional)
 if [ "$TRANSCRIPTION" = yes ]; then
   say "Transcription"
-  "$VENV/bin/pip" install -q faster-whisper moonshine-voice  # Moonshine takes over with its model pack
+  try_again "The transcription programs" "$VENV/bin/pip" install -q faster-whisper moonshine-voice  # Moonshine takes over with its model pack
   echo "ready; its trained model arrives with the updater below"
 fi
 
@@ -284,6 +351,7 @@ done
 echo "Lantern answers."
 echo "Fetching the trained models for the $CHANNEL channel"
 "$VENV/bin/python" "$HOME/radio-node/lantern_update.py" >/dev/null 2>&1 || true
+rm -rf "$DL"
 
 say "Done: Lantern $(node -p 'require(process.argv[1]).version' "$HOME/lantern/lantern-version.json") on the $CHANNEL channel"
 echo "Open it on this Mac:  http://localhost:$PORT/station/"
@@ -293,3 +361,4 @@ echo "Keep the Mac awake while it's your station: System Settings > Energy (or B
 [ -f "$CONF_RN/config.json" ] || echo "To add a radio later: plug it in, then Settings > Connect a radio in Lantern."
 if [ "$YES" = 0 ] && [ -r /dev/tty ]; then open "http://localhost:$PORT/station/" || true; fi
 exit 0
+}
