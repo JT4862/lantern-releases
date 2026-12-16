@@ -1,5 +1,17 @@
 {
  "versions": {
+  "26.188": {
+   "channel": "beta",
+   "date": "2026-12-16T22:21:29.413Z",
+   "commit": "854ca81",
+   "items": [
+    {
+     "title": "Public copy without FEEDBACK; Emergency and HF text for a reader; the Moon worked out on the page",
+     "points": [],
+     "pr": 352
+    }
+   ]
+  },
   "26.187": {
    "channel": "beta",
    "date": "2026-12-16T22:15:15.620Z",
