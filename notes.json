@@ -1,5 +1,17 @@
 {
  "versions": {
+  "26.187": {
+   "channel": "beta",
+   "date": "2026-12-16T22:15:15.620Z",
+   "commit": "7683152",
+   "items": [
+    {
+     "title": "Releases publish through dropped connections",
+     "points": [],
+     "pr": 351
+    }
+   ]
+  },
   "26.186": {
    "channel": "beta",
    "date": "2026-12-16T21:11:37.817Z",
