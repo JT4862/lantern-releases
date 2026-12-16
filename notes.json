@@ -1,5 +1,17 @@
 {
  "versions": {
+  "26.190": {
+   "channel": "beta",
+   "date": "2026-12-16T22:43:41.521Z",
+   "commit": "2b04884",
+   "items": [
+    {
+     "title": "Slow connections: give each address 4 s to open, not half a second",
+     "points": [],
+     "pr": 354
+    }
+   ]
+  },
   "26.189": {
    "channel": "beta",
    "date": "2026-12-16T22:36:19.897Z",
@@ -1004,18 +1016,6 @@
      "title": "Trained models as their own versioned downloads, on the same channels",
      "points": [],
      "pr": 168
-    }
-   ]
-  },
-  "26.3": {
-   "channel": "beta",
-   "date": "2026-12-10T14:26:10Z",
-   "commit": "ad0e58c",
-   "items": [
-    {
-     "title": "Updates on two channels (release and beta), versions 26, 26.1 …",
-     "points": [],
-     "pr": 167
     }
    ]
   }
