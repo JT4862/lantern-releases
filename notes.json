@@ -1,5 +1,17 @@
 {
  "versions": {
+  "26.189": {
+   "channel": "beta",
+   "date": "2026-12-16T22:36:19.897Z",
+   "commit": "2055a67",
+   "items": [
+    {
+     "title": "The missing license notices: the Mac app, the Pi image, and new Whisper or Moonshine models",
+     "points": [],
+     "pr": 353
+    }
+   ]
+  },
   "26.188": {
    "channel": "beta",
    "date": "2026-12-16T22:21:29.413Z",
