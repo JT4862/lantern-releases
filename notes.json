@@ -1,5 +1,17 @@
 {
  "versions": {
+  "26.180": {
+   "channel": "beta",
+   "date": "2026-12-16T20:17:12.030Z",
+   "commit": "45b1073",
+   "items": [
+    {
+     "title": "C1: the OpenHamClock page is gone; / opens Lantern",
+     "points": [],
+     "pr": 344
+    }
+   ]
+  },
   "26.179": {
    "channel": "beta",
    "date": "2026-12-16T19:21:06.459Z",
