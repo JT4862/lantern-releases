@@ -1,5 +1,17 @@
 {
  "versions": {
+  "26.191": {
+   "channel": "beta",
+   "date": "2026-12-16T22:55:26.733Z",
+   "commit": "166cfcf",
+   "items": [
+    {
+     "title": "Whisper: nobody talking gives no text; Pi 4 speeds from 26.186",
+     "points": [],
+     "pr": 355
+    }
+   ]
+  },
   "26.190": {
    "channel": "beta",
    "date": "2026-12-16T22:43:41.521Z",
@@ -1004,18 +1016,6 @@
      "title": "Packs: no macOS ._ files (a box rightly refused cwnet v1 for one)",
      "points": [],
      "pr": 169
-    }
-   ]
-  },
-  "26.4": {
-   "channel": "beta",
-   "date": "2026-12-10T14:54:39Z",
-   "commit": "31a07d7",
-   "items": [
-    {
-     "title": "Trained models as their own versioned downloads, on the same channels",
-     "points": [],
-     "pr": 168
     }
    ]
   }
