@@ -1,5 +1,17 @@
 {
  "versions": {
+  "26.205": {
+   "channel": "beta",
+   "date": "2026-12-17T17:23:14.630Z",
+   "commit": "14e05b5",
+   "items": [
+    {
+     "title": "The log is changed only from home, or away over Tailscale",
+     "points": [],
+     "pr": 369
+    }
+   ]
+  },
   "26.204": {
    "channel": "beta",
    "date": "2026-12-17T17:07:45.295Z",
@@ -1004,18 +1016,6 @@
      "title": "Lantern shows how a phone opens it (the Mac's own name)",
      "points": [],
      "pr": 181
-    }
-   ]
-  },
-  "26.16": {
-   "channel": "beta",
-   "date": "2026-12-10T17:25:30Z",
-   "commit": "075e7eb",
-   "items": [
-    {
-     "title": "The beta agreement, and Lantern's logs to lanternradio.cloud",
-     "points": [],
-     "pr": 180
     }
    ]
   }
