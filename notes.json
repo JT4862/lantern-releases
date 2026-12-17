@@ -466,6 +466,18 @@
     }
    ]
   },
+  "27.5": {
+   "channel": "beta",
+   "date": "2026-12-17T23:01:26.153Z",
+   "commit": "b76c84b",
+   "items": [
+    {
+     "title": "Maps come back once the box is online, without a restart",
+     "points": [],
+     "pr": 377
+    }
+   ]
+  },
   "27.4": {
    "channel": "beta",
    "date": "2026-12-17T22:45:45.674Z",
@@ -1458,18 +1470,6 @@
      "title": "Connect a radio: plug in the cable, the radio is found or picked from one list",
      "points": [],
      "pr": 188
-    }
-   ]
-  },
-  "26.23": {
-   "channel": "beta",
-   "date": "2026-12-10T21:54:56Z",
-   "commit": "bc83ba1",
-   "items": [
-    {
-     "title": "Changing the license later: upgrades and newly licensed listeners",
-     "points": [],
-     "pr": 187
     }
    ]
   }
