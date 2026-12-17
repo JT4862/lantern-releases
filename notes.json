@@ -466,6 +466,18 @@
     }
    ]
   },
+  "27.1": {
+   "channel": "beta",
+   "date": "2026-12-17T18:09:39.330Z",
+   "commit": "f7f81ee",
+   "items": [
+    {
+     "title": "The repo is JT4862/lantern now",
+     "points": [],
+     "pr": 373
+    }
+   ]
+  },
   "26.206": {
    "channel": "beta",
    "date": "2026-12-17T17:27:40.143Z",
@@ -1458,18 +1470,6 @@
      "title": "A Mac uninstaller (into the Trash)",
      "points": [],
      "pr": 184
-    }
-   ]
-  },
-  "26.19": {
-   "channel": "beta",
-   "date": "2026-12-10T18:13:40Z",
-   "commit": "21462ef",
-   "items": [
-    {
-     "title": "Offline US call sign lookups: the FCC license file as a weekly pack",
-     "points": [],
-     "pr": 183
     }
    ]
   }
