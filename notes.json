@@ -1,5 +1,17 @@
 {
  "versions": {
+  "26.203": {
+   "channel": "beta",
+   "date": "2026-12-17T17:02:15.604Z",
+   "commit": "d209f0a",
+   "items": [
+    {
+     "title": "Where the station is follows the radio: header, alerts, POTA, skimmers, new log entries",
+     "points": [],
+     "pr": 366
+    }
+   ]
+  },
   "26.202": {
    "channel": "beta",
    "date": "2026-12-17T16:40:01.683Z",
@@ -1004,18 +1016,6 @@
      "title": "Connect a radio from Settings; Hamlib for radios Lantern has no driver for",
      "points": [],
      "pr": 179
-    }
-   ]
-  },
-  "26.14": {
-   "channel": "beta",
-   "date": "2026-12-10T16:49:33Z",
-   "commit": "a03c471",
-   "items": [
-    {
-     "title": "A double-click installer for the Mac",
-     "points": [],
-     "pr": 178
     }
    ]
   }
