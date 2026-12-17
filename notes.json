@@ -1,5 +1,17 @@
 {
  "versions": {
+  "26.198": {
+   "channel": "beta",
+   "date": "2026-12-17T16:17:30.690Z",
+   "commit": "a110795",
+   "items": [
+    {
+     "title": "Bluetooth radios in Settings: pair, name, choose the one Lantern listens to, forget",
+     "points": [],
+     "pr": 362
+    }
+   ]
+  },
   "26.197": {
    "channel": "beta",
    "date": "2026-12-17T15:54:03.880Z",
@@ -1004,18 +1016,6 @@
      "title": "Lantern on a Mac: Settings, not Pi settings; remote access through the Tailscale app",
      "points": [],
      "pr": 176
-    }
-   ]
-  },
-  "26.11": {
-   "channel": "beta",
-   "date": "2026-12-10T16:14:55Z",
-   "commit": "aafd38c",
-   "items": [
-    {
-     "title": "Editors for radios and channels; one list of repeaters and nets everywhere",
-     "points": [],
-     "pr": 175
     }
    ]
   }
