@@ -466,6 +466,18 @@
     }
    ]
   },
+  "27.3": {
+   "channel": "beta",
+   "date": "2026-12-17T18:34:26.701Z",
+   "commit": "9732aa3",
+   "items": [
+    {
+     "title": "Net mode, History, the schedule and orbit refresh change only from home or Tailscale",
+     "points": [],
+     "pr": 375
+    }
+   ]
+  },
   "27.2": {
    "channel": "beta",
    "date": "2026-12-17T18:19:36.907Z",
@@ -1458,18 +1470,6 @@
      "title": "Setup: callsign fills in the rest, town gives the grid, listening-only license",
      "points": [],
      "pr": 186
-    }
-   ]
-  },
-  "26.21": {
-   "channel": "beta",
-   "date": "2026-12-10T21:45:32Z",
-   "commit": "d29a172",
-   "items": [
-    {
-     "title": "Lantern for Mac as an app: its own window, setup with a progress bar",
-     "points": [],
-     "pr": 185
     }
    ]
   }
