@@ -1,5 +1,17 @@
 {
  "versions": {
+  "26.204": {
+   "channel": "beta",
+   "date": "2026-12-17T17:07:45.295Z",
+   "commit": "8b948dd",
+   "items": [
+    {
+     "title": "The rest follows the radio too: DE point, satellites, FT8 band activity, FM38, forecasts",
+     "points": [],
+     "pr": 368
+    }
+   ]
+  },
   "26.203": {
    "channel": "beta",
    "date": "2026-12-17T17:02:15.604Z",
@@ -1004,18 +1016,6 @@
      "title": "The beta agreement, and Lantern's logs to lanternradio.cloud",
      "points": [],
      "pr": 180
-    }
-   ]
-  },
-  "26.15": {
-   "channel": "beta",
-   "date": "2026-12-10T17:00:16Z",
-   "commit": "984f3f0",
-   "items": [
-    {
-     "title": "Connect a radio from Settings; Hamlib for radios Lantern has no driver for",
-     "points": [],
-     "pr": 179
     }
    ]
   }
