@@ -1,5 +1,17 @@
 {
  "versions": {
+  "26.195": {
+   "channel": "beta",
+   "date": "2026-12-17T00:21:47.399Z",
+   "commit": "a011026",
+   "items": [
+    {
+     "title": "Maps work with no internet on a phone that has never opened Lantern",
+     "points": [],
+     "pr": 359
+    }
+   ]
+  },
   "26.194": {
    "channel": "beta",
    "date": "2026-12-16T23:41:14.938Z",
@@ -1004,18 +1016,6 @@
      "title": "A bug and feedback button on every page",
      "points": [],
      "pr": 173
-    }
-   ]
-  },
-  "26.8": {
-   "channel": "beta",
-   "date": "2026-12-10T15:23:24Z",
-   "commit": "c45cffc",
-   "items": [
-    {
-     "title": "Lantern for Mac: installer, plus the radio programs and updater on macOS",
-     "points": [],
-     "pr": 172
     }
    ]
   }
