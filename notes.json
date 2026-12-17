@@ -466,6 +466,18 @@
     }
    ]
   },
+  "27.8": {
+   "channel": "beta",
+   "date": "2026-12-17T23:39:15.704Z",
+   "commit": "d67e0fd",
+   "items": [
+    {
+     "title": "CI Mac runner: a stalled GitHub download fails after 60 s instead of hanging",
+     "points": [],
+     "pr": 380
+    }
+   ]
+  },
   "27.7": {
    "channel": "beta",
    "date": "2026-12-17T23:36:09.263Z",
@@ -1458,18 +1470,6 @@
      "title": "Updates on a Mac: the new server really starts (launchd race)",
      "points": [],
      "pr": 190
-    }
-   ]
-  },
-  "26.25": {
-   "channel": "beta",
-   "date": "2026-12-10T22:34:16Z",
-   "commit": "27ebf15",
-   "items": [
-    {
-     "title": "Updating Lantern shows itself; Lantern's own confirm boxes",
-     "points": [],
-     "pr": 189
     }
    ]
   }
