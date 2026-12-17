@@ -466,6 +466,18 @@
     }
    ]
   },
+  "27.2": {
+   "channel": "beta",
+   "date": "2026-12-17T18:19:36.907Z",
+   "commit": "bfd874a",
+   "items": [
+    {
+     "title": "An INSTALL tap is never lost, and the update screen never waits forever",
+     "points": [],
+     "pr": 374
+    }
+   ]
+  },
   "27.1": {
    "channel": "beta",
    "date": "2026-12-17T18:09:39.330Z",
@@ -1458,18 +1470,6 @@
      "title": "Lantern for Mac as an app: its own window, setup with a progress bar",
      "points": [],
      "pr": 185
-    }
-   ]
-  },
-  "26.20": {
-   "channel": "beta",
-   "date": "2026-12-10T18:21:38Z",
-   "commit": "6f0d00a",
-   "items": [
-    {
-     "title": "A Mac uninstaller (into the Trash)",
-     "points": [],
-     "pr": 184
     }
    ]
   }
