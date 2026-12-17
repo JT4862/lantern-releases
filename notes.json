@@ -1,5 +1,17 @@
 {
  "versions": {
+  "26.202": {
+   "channel": "beta",
+   "date": "2026-12-17T16:40:01.683Z",
+   "commit": "ab454e3",
+   "items": [
+    {
+     "title": "Live transcripts read like a text thread: oldest at the top, newest at the bottom",
+     "points": [],
+     "pr": 367
+    }
+   ]
+  },
   "26.201": {
    "channel": "beta",
    "date": "2026-12-17T16:23:51.930Z",
@@ -1004,18 +1016,6 @@
      "title": "A double-click installer for the Mac",
      "points": [],
      "pr": 178
-    }
-   ]
-  },
-  "26.13": {
-   "channel": "beta",
-   "date": "2026-12-10T16:42:06Z",
-   "commit": "f6d8ed4",
-   "items": [
-    {
-     "title": "Setup starts from the installer's answers",
-     "points": [],
-     "pr": 177
     }
    ]
   }
