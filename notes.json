@@ -466,6 +466,18 @@
     }
    ]
   },
+  "27.7": {
+   "channel": "beta",
+   "date": "2026-12-17T23:36:09.263Z",
+   "commit": "6dc219d",
+   "items": [
+    {
+     "title": "Access tests: 30 s for the setup that loads station-net.js",
+     "points": [],
+     "pr": 379
+    }
+   ]
+  },
   "27.5": {
    "channel": "beta",
    "date": "2026-12-17T23:01:26.153Z",
@@ -1458,18 +1470,6 @@
      "title": "Updating Lantern shows itself; Lantern's own confirm boxes",
      "points": [],
      "pr": 189
-    }
-   ]
-  },
-  "26.24": {
-   "channel": "beta",
-   "date": "2026-12-10T21:59:12Z",
-   "commit": "587a8fb",
-   "items": [
-    {
-     "title": "Connect a radio: plug in the cable, the radio is found or picked from one list",
-     "points": [],
-     "pr": 188
     }
    ]
   }
