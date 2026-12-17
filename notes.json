@@ -466,6 +466,18 @@
     }
    ]
   },
+  "27.4": {
+   "channel": "beta",
+   "date": "2026-12-17T22:45:45.674Z",
+   "commit": "c949417",
+   "items": [
+    {
+     "title": "Demo station: the QRZ loops, a net transcribed live, FT8 off the air",
+     "points": [],
+     "pr": 376
+    }
+   ]
+  },
   "27.3": {
    "channel": "beta",
    "date": "2026-12-17T18:34:26.701Z",
@@ -1458,18 +1470,6 @@
      "title": "Changing the license later: upgrades and newly licensed listeners",
      "points": [],
      "pr": 187
-    }
-   ]
-  },
-  "26.22": {
-   "channel": "beta",
-   "date": "2026-12-10T21:53:56Z",
-   "commit": "f4ea703",
-   "items": [
-    {
-     "title": "Setup: callsign fills in the rest, town gives the grid, listening-only license",
-     "points": [],
-     "pr": 186
     }
    ]
   }
