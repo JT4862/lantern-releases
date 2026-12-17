@@ -1,5 +1,17 @@
 {
  "versions": {
+  "26.196": {
+   "channel": "beta",
+   "date": "2026-12-17T15:49:53.819Z",
+   "commit": "ee0a1f7",
+   "items": [
+    {
+     "title": "The station's location from the radio's own GPS first, the phone as fallback",
+     "points": [],
+     "pr": 360
+    }
+   ]
+  },
   "26.195": {
    "channel": "beta",
    "date": "2026-12-17T00:21:47.399Z",
@@ -1004,18 +1016,6 @@
      "title": "Each station's own settings: a setup screen, not KE9CLP's compiled in",
      "points": [],
      "pr": 174
-    }
-   ]
-  },
-  "26.9": {
-   "channel": "beta",
-   "date": "2026-12-10T15:40:08Z",
-   "commit": "67d0c17",
-   "items": [
-    {
-     "title": "A bug and feedback button on every page",
-     "points": [],
-     "pr": 173
     }
    ]
   }
