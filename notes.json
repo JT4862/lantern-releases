@@ -1,5 +1,17 @@
 {
  "versions": {
+  "26.206": {
+   "channel": "beta",
+   "date": "2026-12-17T17:27:40.143Z",
+   "commit": "18579d3",
+   "items": [
+    {
+     "title": "Retire the public copy at clock.thebettyproject.cloud",
+     "points": [],
+     "pr": 370
+    }
+   ]
+  },
   "26.205": {
    "channel": "beta",
    "date": "2026-12-17T17:23:14.630Z",
@@ -1004,18 +1016,6 @@
      "title": "A Raspberry Pi image: flash, boot, open lantern.local",
      "points": [],
      "pr": 182
-    }
-   ]
-  },
-  "26.17": {
-   "channel": "beta",
-   "date": "2026-12-10T17:29:21Z",
-   "commit": "b8965dd",
-   "items": [
-    {
-     "title": "Lantern shows how a phone opens it (the Mac's own name)",
-     "points": [],
-     "pr": 181
     }
    ]
   }
