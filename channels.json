@@ -8,5 +8,15 @@
   "file": "lantern-26.206.tar.gz",
   "date": "2026-12-17T17:26:48.277Z",
   "url": "https://github.com/JT4862/lantern-releases/releases/download/v26.206/lantern-26.206.tar.gz"
+ },
+ "stable": {
+  "version": "27",
+  "channel": "stable",
+  "commit": "af7883e",
+  "sha256": "2e768c152b2852b851278086d734b476c22cadd4d6ee6c1806e69234afbda513",
+  "size": 7187533,
+  "file": "lantern-27.tar.gz",
+  "date": "2026-12-17T17:53:28.317Z",
+  "url": "https://github.com/JT4862/lantern-releases/releases/download/v27/lantern-27.tar.gz"
  }
 }

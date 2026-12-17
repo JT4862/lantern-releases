@@ -1,5 +1,471 @@
 {
  "versions": {
+  "27": {
+   "channel": "stable",
+   "date": "2026-12-17T17:53:44.017Z",
+   "commit": "af7883e",
+   "items": [
+    {
+     "title": "A Raspberry Pi image: flash, boot, open lantern.local",
+     "points": [],
+     "pr": 182
+    },
+    {
+     "title": "Offline US call sign lookups: the FCC license file as a weekly pack",
+     "points": [],
+     "pr": 183
+    },
+    {
+     "title": "A Mac uninstaller (into the Trash)",
+     "points": [],
+     "pr": 184
+    },
+    {
+     "title": "Lantern for Mac as an app: its own window, setup with a progress bar",
+     "points": [],
+     "pr": 185
+    },
+    {
+     "title": "Setup: callsign fills in the rest, town gives the grid, listening-only license",
+     "points": [],
+     "pr": 186
+    },
+    {
+     "title": "Changing the license later: upgrades and newly licensed listeners",
+     "points": [],
+     "pr": 187
+    },
+    {
+     "title": "Connect a radio: plug in the cable, the radio is found or picked from one list",
+     "points": [],
+     "pr": 188
+    },
+    {
+     "title": "Updating Lantern shows itself; Lantern's own confirm boxes",
+     "points": [],
+     "pr": 189
+    },
+    {
+     "title": "Updates on a Mac: the new server really starts (launchd race)",
+     "points": [],
+     "pr": 190
+    },
+    {
+     "title": "HF pages follow the connected radio; new menu, Settings tabs, release notes",
+     "points": [
+      "Connecting a radio switches HF, CW and FT8 to it right away, with no reload",
+      "Settings shows the connected radio in a green box with its frequency, and offers its USB sound card with one button",
+      "The radio's own sound card is found on a Mac too",
+      "New menu: Home, UHF/VHF, HF, CW, FT8, Logbook, History, Settings",
+      "Emergency is a button next to the clock",
+      "Settings has tabs: Station, Radios, Repeaters, Updates, Network (Repeaters moved here)",
+      "Click the build box at the top right to see what's in each build; Updates shows what's new before you install"
+     ],
+     "pr": 191
+    },
+    {
+     "title": "Only the radios connected through Lantern: no built-in FT-991A",
+     "points": [
+      "HF, CW and FT8 show only the radio you connected, never an FT-991A you don't have",
+      "A new Lantern starts with no radios: each one appears when you connect it"
+     ],
+     "pr": 193
+    },
+    {
+     "title": "SDR waterfall: pinch to zoom, drag along the band; the gain menu works",
+     "points": [
+      "The SDR waterfall: pinch to zoom in on frequencies, drag left and right to move along the band, double-tap to see the whole band again",
+      "Drag past the edge of what the SDR hears and it retunes there when you let go",
+      "On a Mac, ctrl + scroll or a trackpad pinch zooms",
+      "The SDR's gain menu lists its gain steps again (it only showed \"auto\")"
+     ],
+     "pr": 196
+    },
+    {
+     "title": "SDR waterfall: hide the background noise; the radio's mark at the top",
+     "points": [
+      "The SDR waterfall has a Noise setting: SHOW, DIM or HIDE. HIDE draws the background noise black, so a repeater keying up stands out",
+      "Where your radio is tuned shows as a thick mark at the top of the waterfall instead of a line down through it"
+     ],
+     "pr": 197
+    },
+    {
+     "title": "Editing a repeater: a pop-up, with its tone mode; saving keeps its note",
+     "points": [
+      "EDIT on a repeater opens a pop-up with its settings",
+      "Each repeater has a Tone mode: TONE (send the tone) or TSQL (send it and stay quiet until the repeater sends it back, so the squelch can stay low)",
+      "Saving a repeater keeps its note"
+     ],
+     "pr": 198
+    },
+    {
+     "title": "The radio window on a phone: readable waterfall labels, the audio toolbar, the meters",
+     "points": [
+      "On a phone, the SDR waterfall's frequency labels no longer pile on top of each other",
+      "On a phone, the audio toolbar (response, gain, AGC, EQ) no longer overlaps itself, and the meters use the full width",
+      "The waterfall's Noise setting starts on DIM"
+     ],
+     "pr": 207
+    },
+    {
+     "title": "Lantern's maps on Protomaps (OpenStreetMap data), offline-ready",
+     "points": [],
+     "pr": 208
+    },
+    {
+     "title": "Lantern: CHECK NOW says what it found; TUNE TO THIS NOW on a net",
+     "points": [],
+     "pr": 211
+    },
+    {
+     "title": "Lantern transcribes on Moonshine Streaming, live while the station talks",
+     "points": [],
+     "pr": 212
+    },
+    {
+     "title": "Lantern: live captions as a net is said; repeater buttons get their labels back",
+     "points": [],
+     "pr": 213
+    },
+    {
+     "title": "CI: Linux jobs on the self-hosted hamclock runner",
+     "points": [],
+     "pr": 218
+    },
+    {
+     "title": "Moonshine node: survive a deleted recording, and audio it can't keep up with",
+     "points": [],
+     "pr": 214
+    },
+    {
+     "title": "lantern-release: retry the clone and push to lantern-releases",
+     "points": [],
+     "pr": 220
+    },
+    {
+     "title": "CI: Mac jobs on a fresh macOS VM on the Mac Studio",
+     "points": [],
+     "pr": 221
+    },
+    {
+     "title": "Word timing: wait for three quiet minutes before starting",
+     "points": [],
+     "pr": 222
+    },
+    {
+     "title": "CW page keeps only clips that look like real CW",
+     "points": [
+      "The CW page no longer saves short noise clips (ones that read only \"E\" or \"T\") for training. It now keeps the same clips as the always-on recorder."
+     ],
+     "pr": 230
+    },
+    {
+     "title": "Fix the flaky cwnet off-centre tone test",
+     "points": [
+      "Nothing to test: a test-only change."
+     ],
+     "pr": 232
+    },
+    {
+     "title": "CI: unit tests and lint on the self-hosted runners",
+     "points": [],
+     "pr": 231
+    },
+    {
+     "title": "CW recorder core tests: 20 s timeout",
+     "points": [
+      "Nothing to test: a test-only change."
+     ],
+     "pr": 236
+    },
+    {
+     "title": "Recordings folder for training audio; pause when its drive is gone",
+     "points": [
+      "Settings > Station > RECORDINGS: pick an external drive for CW recordings (History's CW sessions and the CW training clips). On a drive Lantern may use up to a quarter of its free space; on the station's own disk it stops at 20 GB.",
+      "If that drive is unplugged, CW recording pauses (REC PAUSED on the CW page, a note in History) and starts again by itself when the drive is back. Nothing is saved to the internal disk meanwhile."
+     ],
+     "pr": 240
+    },
+    {
+     "title": "S meter: labels over S9 never overlap on a narrow meter",
+     "points": [
+      "On a phone, the S meter's scale over S9 reads \"+20 +40 +60\" with no labels running into each other."
+     ],
+     "pr": 242
+    },
+    {
+     "title": "CI: a beta publishes only after lint and unit tests pass",
+     "points": [],
+     "pr": 250
+    },
+    {
+     "title": "CI: fetch the WASM bundles before unit tests",
+     "points": [],
+     "pr": 255
+    },
+    {
+     "title": "FT8 recorded with no page open: the server's own FT8 decoder",
+     "points": [
+      "Lantern now records FT8 by itself: leave a radio on an FT8 frequency (14.074, 7.074 ...) in DATA mode and History keeps every slot's decodes and the audio, with no page open.",
+      "It pauses while the recordings drive is unplugged."
+     ],
+     "pr": 246
+    },
+    {
+     "title": "Weather radio, phase 1: SAME alerts and the 1050 Hz alarm, no live transcription",
+     "points": [
+      "Tune a radio to a NOAA Weather Radio channel (162.400 to 162.550): Lantern no longer tries to transcribe it. It listens for weather alerts instead and shows them in the header, even with no internet.",
+      "A warning for your own county sounds a short alarm on open Lantern pages. Settings > Radios > WEATHER RADIO turns warnings and watches on or off.",
+      "History > WX keeps the alerts heard, with the audio around them."
+     ],
+     "pr": 252
+    },
+    {
+     "title": "Weather radio, phase 2: the Weather Service's own text on the FM page",
+     "points": [
+      "Tune a radio to a NOAA Weather Radio channel on the FM page: a WEATHER RADIO panel shows the alerts heard on the air and, with internet, the Weather Service's forecast for your zone, the hazardous weather outlook, and the marine forecast wh"
+     ],
+     "pr": 254
+    },
+    {
+     "title": "Load guard: the recorders shed their own work on a busy Pi",
+     "points": [
+      "Settings > Station > RECORDERS shows what the CW, FT8 and weather recorders are doing.",
+      "If the box gets too busy (a Pi on a busy band during a net), Lantern pauses FT8 recording first, then CW's second decoder, so the radio's audio and AI LISTEN keep up, and says so there. They come back by themselves once it's calm."
+     ],
+     "pr": 257
+    },
+    {
+     "title": "CI: run the Python unit tests (radio-node, Beacon power-check solver)",
+     "points": [],
+     "pr": 276
+    },
+    {
+     "title": "Model packs only where a feature wants them, one restart per service",
+     "points": [],
+     "pr": 275
+    },
+    {
+     "title": "Weather radio: alarms for US stations, a county typed in Settings, LOOK UP AGAIN",
+     "points": [],
+     "pr": 274
+    },
+    {
+     "title": "lantern-model.sh: relist an existing release's pack, and never reuse a release's number",
+     "points": [],
+     "pr": 279
+    },
+    {
+     "title": "Auto-switch: keep switching after a key-up, see past an open squelch, wait at most 5 min",
+     "points": [],
+     "pr": 288
+    },
+    {
+     "title": "Auto-switch on screen: toasts and a chime on every page, a strip on U/V",
+     "points": [
+      "Toasts on every page.",
+      "\"Switched to Kewaskum 444.575, 8 mi\" with a chime.",
+      "\"Auto-switch paused. You tuned the radio to 146.520 by hand.\" with a softer chime.",
+      "Errors.",
+      "Each event shows once, by its id (new in #288). Nothing from before the page opened counts as news. Toasts stay 10 s, long enough to glance at from the driver's seat.",
+      "A heads-up before a switch, counting down between polls:",
+      "\"Switching to Kewaskum 444.575 (8 mi) in 12 s\" after a switch, while it waits out the 30 s between switches;",
+      "\"Next: … Switching after 8 s of quiet\" while waiting for quiet;"
+     ],
+     "pr": 290
+    },
+    {
+     "title": "Maps say when they need internet; the log form fits its date and band chip",
+     "points": [],
+     "pr": 291
+    },
+    {
+     "title": "Lantern's fonts served from the box: no Google Fonts request; new CSS in its own files",
+     "points": [],
+     "pr": 292
+    },
+    {
+     "title": "Maps: a live \"you are here\" dot, followed on the U/V heard map",
+     "points": [],
+     "pr": 293
+    },
+    {
+     "title": "You-are-here: the dot from the server goes on time even when nothing re-renders",
+     "points": [],
+     "pr": 295
+    },
+    {
+     "title": "Maps M1: the box serves map tiles one at a time, from offline packs first",
+     "points": [],
+     "pr": 294
+    },
+    {
+     "title": "Maps M2: the offline map pack downloads when the owner taps DOWNLOAD",
+     "points": [],
+     "pr": 296
+    },
+    {
+     "title": "Maps M3: build and publish the offline map pack (lantern-maps.sh)",
+     "points": [],
+     "pr": 297
+    },
+    {
+     "title": "Commit hook: .husky/pre-commit is executable again, so lint-staged runs on commits",
+     "points": [],
+     "pr": 299
+    },
+    {
+     "title": "Commit hook: find its helper beside itself, so branches from before #299 can commit (urgent)",
+     "points": [],
+     "pr": 305
+    },
+    {
+     "title": "Weather radio, phase 3: offline weather text, one broadcast an hour, nets first",
+     "points": [],
+     "pr": 306
+    },
+    {
+     "title": "Offline weather text: one retry for a spoken alert the box was too busy for",
+     "points": [],
+     "pr": 307
+    },
+    {
+     "title": "check-package: any node: specifier is Node's own (unblocks the release)",
+     "points": [],
+     "pr": 311
+    },
+    {
+     "title": "CI: Lantern's workflows run the Node every box runs (26), from one .nvmrc",
+     "points": [],
+     "pr": 312
+    },
+    {
+     "title": "Load guard: the FT8 decoder's slot times in /api/station/recorders",
+     "points": [],
+     "pr": 308
+    },
+    {
+     "title": "The package carries its license notices; Settings says what Lantern is made of",
+     "points": [],
+     "pr": 340
+    },
+    {
+     "title": "FT8: our own copy of the decoder, instead of downloading it on every build",
+     "points": [],
+     "pr": 343
+    },
+    {
+     "title": "C1: the OpenHamClock page is gone; / opens Lantern",
+     "points": [],
+     "pr": 344
+    },
+    {
+     "title": "Orbits: one file a day from AMSAT; CelesTrak only as a backup",
+     "points": [],
+     "pr": 347
+    },
+    {
+     "title": "Feeds: a failing one is left alone; weather alerts never say \"none\" by mistake",
+     "points": [],
+     "pr": 348
+    },
+    {
+     "title": "Orbits: what the old code needed is gone; idle orbits aren't \"down\"",
+     "points": [],
+     "pr": 350
+    },
+    {
+     "title": "Releases publish through dropped connections",
+     "points": [],
+     "pr": 351
+    },
+    {
+     "title": "Public copy without FEEDBACK; Emergency and HF text for a reader; the Moon worked out on the page",
+     "points": [],
+     "pr": 352
+    },
+    {
+     "title": "The missing license notices: the Mac app, the Pi image, and new Whisper or Moonshine models",
+     "points": [],
+     "pr": 353
+    },
+    {
+     "title": "Slow connections: give each address 4 s to open, not half a second",
+     "points": [],
+     "pr": 354
+    },
+    {
+     "title": "Whisper: nobody talking gives no text; Pi 4 speeds from 26.186",
+     "points": [],
+     "pr": 355
+    },
+    {
+     "title": "Installers and updater: downloads go on after a dropped connection",
+     "points": [],
+     "pr": 356
+    },
+    {
+     "title": "Updater: npm or pip running out of time is a slow line, not a bad version",
+     "points": [],
+     "pr": 357
+    },
+    {
+     "title": "The server parts Lantern never asks for are gone; 150 MB less memory",
+     "points": [],
+     "pr": 358
+    },
+    {
+     "title": "Maps work with no internet on a phone that has never opened Lantern",
+     "points": [],
+     "pr": 359
+    },
+    {
+     "title": "The station's location from the radio's own GPS first, the phone as fallback",
+     "points": [],
+     "pr": 360
+    },
+    {
+     "title": "About Lantern: OpenHamClock in the credits list with the other projects",
+     "points": [],
+     "pr": 361
+    },
+    {
+     "title": "Bluetooth radios in Settings: pair, name, choose the one Lantern listens to, forget",
+     "points": [],
+     "pr": 362
+    },
+    {
+     "title": "Settings: Updates is always the last tab, and a test keeps it there",
+     "points": [],
+     "pr": 365
+    },
+    {
+     "title": "Live transcripts read like a text thread: oldest at the top, newest at the bottom",
+     "points": [],
+     "pr": 367
+    },
+    {
+     "title": "Where the station is follows the radio: header, alerts, POTA, skimmers, new log entries",
+     "points": [],
+     "pr": 366
+    },
+    {
+     "title": "The rest follows the radio too: DE point, satellites, FT8 band activity, FM38, forecasts",
+     "points": [],
+     "pr": 368
+    },
+    {
+     "title": "The log is changed only from home, or away over Tailscale",
+     "points": [],
+     "pr": 369
+    },
+    {
+     "title": "Retire the public copy at clock.thebettyproject.cloud",
+     "points": [],
+     "pr": 370
+    }
+   ]
+  },
   "26.206": {
    "channel": "beta",
    "date": "2026-12-17T17:27:40.143Z",
@@ -1004,18 +1470,6 @@
      "title": "Offline US call sign lookups: the FCC license file as a weekly pack",
      "points": [],
      "pr": 183
-    }
-   ]
-  },
-  "26.18": {
-   "channel": "beta",
-   "date": "2026-12-10T17:57:08Z",
-   "commit": "73b329c",
-   "items": [
-    {
-     "title": "A Raspberry Pi image: flash, boot, open lantern.local",
-     "points": [],
-     "pr": 182
     }
    ]
   }
