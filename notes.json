@@ -1,5 +1,17 @@
 {
  "versions": {
+  "26.197": {
+   "channel": "beta",
+   "date": "2026-12-17T15:54:03.880Z",
+   "commit": "3a93739",
+   "items": [
+    {
+     "title": "About Lantern: OpenHamClock in the credits list with the other projects",
+     "points": [],
+     "pr": 361
+    }
+   ]
+  },
   "26.196": {
    "channel": "beta",
    "date": "2026-12-17T15:49:53.819Z",
@@ -1004,18 +1016,6 @@
      "title": "Editors for radios and channels; one list of repeaters and nets everywhere",
      "points": [],
      "pr": 175
-    }
-   ]
-  },
-  "26.10": {
-   "channel": "beta",
-   "date": "2026-12-10T15:51:34Z",
-   "commit": "7e5e716",
-   "items": [
-    {
-     "title": "Each station's own settings: a setup screen, not KE9CLP's compiled in",
-     "points": [],
-     "pr": 174
     }
    ]
   }
