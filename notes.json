@@ -1,5 +1,17 @@
 {
  "versions": {
+  "26.201": {
+   "channel": "beta",
+   "date": "2026-12-17T16:23:51.930Z",
+   "commit": "4c64cc2",
+   "items": [
+    {
+     "title": "Settings: Updates is always the last tab, and a test keeps it there",
+     "points": [],
+     "pr": 365
+    }
+   ]
+  },
   "26.198": {
    "channel": "beta",
    "date": "2026-12-17T16:17:30.690Z",
@@ -1004,18 +1016,6 @@
      "title": "Setup starts from the installer's answers",
      "points": [],
      "pr": 177
-    }
-   ]
-  },
-  "26.12": {
-   "channel": "beta",
-   "date": "2026-12-10T16:35:05Z",
-   "commit": "ff8e8a4",
-   "items": [
-    {
-     "title": "Lantern on a Mac: Settings, not Pi settings; remote access through the Tailscale app",
-     "points": [],
-     "pr": 176
     }
    ]
   }
